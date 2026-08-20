@@ -1,0 +1,293 @@
+@page {
+  size: A3 landscape;
+  margin: 0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 420mm;
+  height: 297mm;
+  overflow: hidden;
+  background: #071821;
+  color: #d5eef2;
+  font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.sheet {
+  position: relative;
+  width: 420mm;
+  height: 297mm;
+  padding: 12mm 12mm 11mm;
+  background:
+    linear-gradient(rgba(126, 200, 212, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(126, 200, 212, 0.035) 1px, transparent 1px),
+    radial-gradient(ellipse at 18% 0%, rgba(42, 106, 128, 0.18), transparent 42%),
+    #071821;
+  background-size: 8mm 8mm, 8mm 8mm, 100% 100%, 100% 100%;
+}
+
+.sheet::before {
+  content: "";
+  position: absolute;
+  inset: 6mm;
+  border: 0.35mm solid rgba(196, 162, 101, 0.55);
+  pointer-events: none;
+}
+
+.sheet::after {
+  content: "";
+  position: absolute;
+  inset: 7.4mm;
+  border: 0.12mm solid rgba(126, 200, 212, 0.22);
+  pointer-events: none;
+}
+
+header.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 4mm;
+  border-bottom: 0.25mm solid rgba(196, 162, 101, 0.7);
+  position: relative;
+  z-index: 2;
+}
+
+.brand {
+  font-size: 9pt;
+  letter-spacing: 0.28em;
+  font-weight: 600;
+  color: #c4a265;
+}
+
+.brand span {
+  color: rgba(213, 238, 242, 0.38);
+  letter-spacing: 0.18em;
+  font-weight: 500;
+  margin-left: 2.5mm;
+}
+
+h1 {
+  font-size: 22pt;
+  font-weight: 600;
+  color: #f4f8f8;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.sheet-no {
+  text-align: right;
+}
+
+.sheet-no .n {
+  font-size: 22pt;
+  font-weight: 600;
+  color: #c4a265;
+  letter-spacing: 0.04em;
+}
+
+.sheet-no .l {
+  font-size: 8pt;
+  letter-spacing: 0.2em;
+  color: rgba(213, 238, 242, 0.45);
+  margin-top: 1mm;
+}
+
+.lede {
+  margin-top: 3.5mm;
+  max-width: 240mm;
+  font-size: 10pt;
+  line-height: 1.35;
+  color: rgba(213, 238, 242, 0.72);
+}
+
+.stage {
+  position: relative;
+  z-index: 1;
+  margin-top: 5mm;
+}
+
+.view-label {
+  font-size: 7.5pt;
+  letter-spacing: 0.22em;
+  color: #c4a265;
+  font-weight: 600;
+  margin-bottom: 2mm;
+}
+
+svg.drawing {
+  display: block;
+  overflow: visible;
+}
+
+.dim { fill: none; stroke: #7ec8d4; stroke-width: 0.6; }
+.dim-tick { stroke: #7ec8d4; stroke-width: 0.7; }
+.air { fill: rgba(126, 200, 212, 0.07); stroke: #9ad7e0; stroke-width: 1.1; }
+.air-strong { fill: rgba(126, 200, 212, 0.11); stroke: #d5eef2; stroke-width: 1.25; }
+.ghost { fill: none; stroke: rgba(154, 215, 224, 0.28); stroke-width: 0.8; }
+.center { stroke: rgba(196, 162, 101, 0.45); stroke-width: 0.45; stroke-dasharray: 3 2.2; fill: none; }
+.call { fill: #c4a265; }
+.call-line { stroke: #c4a265; stroke-width: 0.7; fill: none; }
+.label {
+  font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  fill: #d5eef2;
+  letter-spacing: 0.04em;
+}
+.label-dim {
+  font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 20px;
+  fill: #7ec8d4;
+  font-weight: 600;
+}
+.label-brass {
+  font-family: "Avenir Next", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  fill: #c4a265;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.row {
+  display: flex;
+  gap: 6mm;
+}
+
+.col { flex: 1; min-width: 0; }
+
+.pills {
+  display: flex;
+  gap: 2.5mm;
+  flex-wrap: wrap;
+  margin-top: 3mm;
+}
+
+.pill {
+  border: 0.18mm solid rgba(196, 162, 101, 0.55);
+  color: #c4a265;
+  font-size: 7.5pt;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  padding: 1.4mm 3mm 1.1mm;
+}
+
+.notes {
+  margin-top: 4mm;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 5mm;
+  align-items: end;
+}
+
+.note-list {
+  font-size: 8pt;
+  line-height: 1.45;
+  color: rgba(213, 238, 242, 0.62);
+}
+
+.note-list strong { color: #d5eef2; font-weight: 600; }
+
+.title-block {
+  border: 0.25mm solid rgba(196, 162, 101, 0.7);
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr 0.8fr;
+  font-size: 7.4pt;
+  color: rgba(213, 238, 242, 0.78);
+}
+
+.title-block .cell {
+  padding: 2mm 2.6mm;
+  border-right: 0.12mm solid rgba(126, 200, 212, 0.2);
+  border-bottom: 0.12mm solid rgba(126, 200, 212, 0.2);
+}
+
+.title-block .cell:nth-child(3n) { border-right: none; }
+.title-block .k {
+  display: block;
+  font-size: 6.2pt;
+  letter-spacing: 0.16em;
+  color: #c4a265;
+  margin-bottom: 0.6mm;
+}
+
+.legend {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8pt;
+}
+
+.legend th {
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  font-size: 6.8pt;
+  color: #c4a265;
+  border-bottom: 0.18mm solid rgba(196, 162, 101, 0.5);
+  padding: 1.4mm 2mm 1.6mm 0;
+}
+
+.legend td {
+  padding: 1.7mm 2mm 1.7mm 0;
+  border-bottom: 0.1mm solid rgba(126, 200, 212, 0.16);
+  color: rgba(213, 238, 242, 0.78);
+  vertical-align: top;
+}
+
+.legend .num {
+  color: #c4a265;
+  font-weight: 600;
+  width: 8mm;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 3mm;
+  margin-top: 3mm;
+}
+
+.step {
+  border: 0.18mm solid rgba(126, 200, 212, 0.28);
+  background: rgba(7, 24, 33, 0.35);
+  padding: 4mm 3.5mm 3.5mm;
+  min-height: 78mm;
+}
+
+.step .n {
+  font-size: 8pt;
+  letter-spacing: 0.2em;
+  color: #c4a265;
+  font-weight: 600;
+}
+
+.step h3 {
+  font-size: 13pt;
+  font-weight: 600;
+  color: #f4f8f8;
+  margin: 2mm 0 2mm;
+}
+
+.step p {
+  font-size: 8.2pt;
+  line-height: 1.4;
+  color: rgba(213, 238, 242, 0.68);
+}
+
+.hero-line {
+  margin-top: 5mm;
+  font-size: 16pt;
+  font-weight: 600;
+  color: #f4f8f8;
+  letter-spacing: -0.02em;
+}
+
+.fineprint {
+  position: absolute;
+  left: 12mm;
+  bottom: 7.8mm;
+  font-size: 6.4pt;
+  letter-spacing: 0.08em;
+  color: rgba(213, 238, 242, 0.32);
+  z-index: 3;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Tow-Glide — 03 Tow and Release</title>
+  <link rel="stylesheet" href="blueprint.css" />
+  <style>
+    .tr { display: grid; grid-template-columns: 1.25fr 1fr; gap: 8mm; margin-top: 5mm; }
+    .rules { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-top: 4mm; }
+    .rule {
+      border: 0.18mm solid rgba(196, 162, 101, 0.4);
+      padding: 3mm 3.2mm;
+    }
+    .rule .k { font-size: 7pt; letter-spacing: 0.16em; color: #c4a265; font-weight: 600; }
+    .rule p { font-size: 8.4pt; color: #d5eef2; margin-top: 1.2mm; line-height: 1.35; }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="top">
+      <div>
+        <div class="brand">TOW-GLIDE <span>PROMOTIONAL BLUEPRINT</span></div>
+        <h1>Tow and release</h1>
+      </div>
+      <div class="sheet-no">
+        <div class="n">04 / 05</div>
+        <div class="l">INDEPENDENT MECHANICAL RELEASE</div>
+      </div>
+    </header>
+    <p class="lede">The release is a first-class subsystem, not a hook taped to foam. The glider can always drop the rope. That ability must not depend on the tug.</p>
+
+    <div class="tr">
+      <div>
+        <div class="view-label">NOSE SECTION  ·  SCHEMATIC</div>
+        <svg class="drawing" viewBox="0 0 900 620" width="220mm" height="150mm">
+          <!-- sectioned foam -->
+          <path class="air" d="M40 280 C80 160 180 110 300 120 L760 150 L780 180 L770 360 L300 400 C160 400 60 360 40 280 Z"/>
+          <!-- carbon longerons -->
+          <path d="M120 250 L720 268" fill="none" stroke="#c4a265" stroke-width="3"/>
+          <path d="M130 330 L720 318" fill="none" stroke="#c4a265" stroke-width="3"/>
+          <text class="label-brass" x="540" y="248">CARBON LOAD PATH</text>
+          <rect x="70" y="230" width="54" height="36" fill="rgba(7,24,33,0.5)" stroke="#9ad7e0" stroke-width="1.2"/>
+          <line x1="70" y1="248" x2="8" y2="248" stroke="#c4a265" stroke-width="0.9"/>
+          <text class="label" x="8" y="238">CAMERA</text>
+          <rect x="300" y="300" width="70" height="44" fill="rgba(196,162,101,0.2)" stroke="#c4a265" stroke-width="1.3"/>
+          <line x1="335" y1="300" x2="335" y2="200" stroke="#c4a265" stroke-width="0.9"/>
+          <text class="label-brass" x="250" y="190">RELEASE SERVO</text>
+          <line x1="370" y1="322" x2="470" y2="322" stroke="#d5eef2" stroke-width="2"/>
+          <rect x="468" y="312" width="54" height="20" rx="2" fill="none" stroke="#c4a265" stroke-width="1.6"/>
+          <line x1="495" y1="332" x2="495" y2="430" stroke="#c4a265" stroke-width="0.9"/>
+          <text class="label-brass" x="430" y="452">METAL PIN</text>
+          <circle cx="560" cy="322" r="16" fill="none" stroke="#9ad7e0" stroke-width="1.6"/>
+          <line x1="576" y1="322" x2="800" y2="168" stroke="#7ec8d4" stroke-width="1.3"/>
+          <text class="label" x="610" y="250">TOW LINE</text>
+          <path d="M250 276 L520 284 L520 300 L250 294 Z" fill="rgba(196,162,101,0.12)" stroke="#c4a265" stroke-width="1"/>
+          <line x1="260" y1="276" x2="180" y2="110" stroke="#c4a265" stroke-width="0.9"/>
+          <text class="label" x="40" y="98">LOAD-SPREADING</text>
+          <text class="label" x="40" y="120">STRUCTURE</text>
+          <circle cx="500" cy="322" r="28" fill="none" stroke="#c4a265" stroke-width="1" stroke-dasharray="3 2"/>
+          <text class="label-brass" x="360" y="500">REINFORCED TOW POINT</text>
+          <g transform="translate(820,130)">
+            <rect x="-28" y="-8" width="56" height="16" rx="3" fill="none" stroke="#9ad7e0" stroke-width="1.2"/>
+            <circle cx="-22" cy="-18" r="8" fill="none" stroke="#9ad7e0" stroke-width="1.1"/>
+            <circle cx="22" cy="-18" r="8" fill="none" stroke="#9ad7e0" stroke-width="1.1"/>
+            <circle cx="-22" cy="18" r="8" fill="none" stroke="#9ad7e0" stroke-width="1.1"/>
+            <circle cx="22" cy="18" r="8" fill="none" stroke="#9ad7e0" stroke-width="1.1"/>
+            <text class="label" x="0" y="48" text-anchor="middle">TUG</text>
+          </g>
+        </svg>
+      </div>
+      <div>
+        <div class="view-label">INDEPENDENCE RULE</div>
+        <p class="note-list" style="margin-bottom:3mm">The glider’s ability to leave the tug must not depend on any of the following.</p>
+        <div class="rules">
+          <div class="rule"><div class="k">01</div><p>Tug software</p></div>
+          <div class="rule"><div class="k">02</div><p>A radio command from the tug</p></div>
+          <div class="rule"><div class="k">03</div><p>Electrical power on the tug</p></div>
+          <div class="rule"><div class="k">04</div><p>A working data link</p></div>
+        </div>
+        <p class="note-list" style="margin-top:5mm">
+          <strong>Mechanical release on the glider is the last word.</strong>
+          A dedicated servo withdraws a metal pin. Load from the rope enters a reinforced tow point and is spread through carbon into the foam. The four flight surfaces stay on their own servos.
+        </p>
+        <p class="note-list" style="margin-top:3mm">
+          The first tug is a conventional multirotor with excess thrust — the wrong long-term tug and the right first tug. Hover, position and abort are easy. Lessons transfer to fixed-wing later.
+        </p>
+        <div class="pills" style="margin-top:5mm">
+          <div class="pill">GLIDER DROPS THE ROPE</div>
+          <div class="pill">TUG ABORTS OR RETURNS</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="notes">
+      <div class="note-list">
+        This sheet is a schematic of the idea, not a pin-and-horn manufacturing detail. Pin geometry, servo torque and proof loads are earned in flight-test stages 4–6.
+      </div>
+      <div class="title-block">
+        <div class="cell"><span class="k">PROJECT</span>Tow-Glide consumer glider</div>
+        <div class="cell"><span class="k">SHEET</span>04  ·  Tow and release</div>
+        <div class="cell"><span class="k">REV</span>A  ·  August 2026</div>
+        <div class="cell"><span class="k">RELEASE</span>Metal pin  ·  dedicated servo</div>
+        <div class="cell"><span class="k">TUG</span>Customer multirotor</div>
+        <div class="cell"><span class="k">STATUS</span>Promotional  ·  Rev A</div>
+      </div>
+    </div>
+    <div class="fineprint">CONFIDENTIAL  ·  TOW-GLIDE  ·  SHEET 04 OF 05  ·  NOT FOR MANUFACTURE</div>
+  </article>
+</body>
+</html>
