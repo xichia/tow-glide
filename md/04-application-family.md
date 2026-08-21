@@ -43,14 +43,17 @@ This is the most affordable way to advance the wider programme. RC and universit
 
 ## Shared requirement
 
-Every application assumes:
+Every application above assumes:
 
 1. A reusable tug
 2. A reliable release
 3. The ability for the towed aircraft to continue independently
 4. A recovery plan for both aircraft
 
+A public [FPV glider venue](15-fpv-glider-venue.md) can fly the same RC glider without a tug, using a site high-line instead. That is a commercial use of the RC airframe, not a fifth towed-aircraft type, and it does not change the tug requirement for A–C.
+
 ## Next
 
 - [5. Public aerospace-sports centre](05-public-aerospace-sports-centre.md)
 - [9. RC technology demonstrator](09-rc-technology-demonstrator.md)
+- [15. FPV glider venue](15-fpv-glider-venue.md)

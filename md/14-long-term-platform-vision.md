@@ -33,7 +33,8 @@ If the infrastructure works, most aircraft in this ecosystem should not need the
 
 This is the same principle as [section 2](02-technology-principle.md), applied to a whole club or public site instead of one aircraft.
 
-## Back to the start
+## Next
 
+- [15. FPV glider venue](15-fpv-glider-venue.md) — a nearer public use of the RC glider
 - [1. Core vision](01-core-vision.md)
 - [Idea tree](README.md)

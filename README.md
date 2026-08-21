@@ -2,6 +2,10 @@
 
 **Making gliding and aerospace more accessible with reusable electric launch aircraft**
 
+[![General arrangement of the unpowered consumer glider](docs/blueprints/02-general-arrangement.png)](docs/blueprints/tow-glide-promotional-blueprints.pdf)
+
+*Promotional three-view of the first product: a foam, motorless first-person-view (FPV) glider. Not a manufacturing drawing. [All five sheets](docs/blueprints/README.md).*
+
 Tow-Glide separates the aircraft that provides power from the aircraft that carries the person, cargo or research equipment. A reusable electric **tug** provides the energy for take-off and climb. The **towed aircraft** then releases, continues its own flight, and lands independently. The tug returns to be used again.
 
 This repository explains the idea: its purpose, launch methods, possible uses, safety approach, RC demonstrator and long-term direction.
@@ -38,7 +42,8 @@ md/
 ├── 11-rc-prototype-economics.md
 ├── 12-technology-development-ladder.md
 ├── 13-commercial-pathways.md
-└── 14-long-term-platform-vision.md
+├── 14-long-term-platform-vision.md
+└── 15-fpv-glider-venue.md
 ```
 
 ## Map
@@ -57,5 +62,6 @@ md/
 12. [Technology development ladder](md/12-technology-development-ladder.md)
 13. [Commercial pathways](md/13-commercial-pathways.md)
 14. [Long-term platform vision](md/14-long-term-platform-vision.md)
+15. [FPV glider venue](md/15-fpv-glider-venue.md)
 
 Start at [md/README.md](md/README.md) for the full outline.

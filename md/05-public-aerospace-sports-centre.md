@@ -57,6 +57,9 @@ The centre’s outcome is people with skills, not simply flights completed. The 
 
 Recreation creates public visibility. STEM education and research and development (R&D) create depth. Shared electric launch infrastructure can serve all four activities.
 
+A smaller FPV-only shed or park site is a different thing: hourly rental of the RC glider for people who do not own a drone. It does not replace this centre. See [15. FPV glider venue](15-fpv-glider-venue.md).
+
 ## Next
 
 - [6. Participant pathway](06-participant-pathway.md)
+- [15. FPV glider venue](15-fpv-glider-venue.md)

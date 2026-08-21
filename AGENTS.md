@@ -59,7 +59,7 @@ The first commercial product is the drone-towed FPV glider sold to people who al
 ## Writing in `md/`
 
 - One idea per file. `md/README.md` is an index and the arc, not a paste of the children.
-- Keep the numbered order: `01-core-vision` → `14-long-term-platform-vision`.
+- Keep the numbered order: `01-core-vision` → `15-fpv-glider-venue`.
 - Prefer editing an existing note over adding a parallel file.
 - New files must be linked from `md/README.md` and from the tree in the root README.
 - End notes with a **Next** (or **Back**) link so the tree stays walkable.

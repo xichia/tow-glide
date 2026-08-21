@@ -73,8 +73,15 @@ tow-glide
 │   ├── Lead SKU: PNP-FPV, A$379 inc GST (working target)
 │   └── Clubs, centres, STEM, UAV, cargo, electric aviation
 │
-└── 14. Long-term platform vision
-    └── Reusable electric aerial infrastructure
+├── 14. Long-term platform vision
+│   └── Reusable electric aerial infrastructure
+│
+└── 15. FPV glider venue
+    ├── Fleet of motorless FPV gliders at a park, shed or warehouse
+    ├── Hourly public use; visitors need not own a drone
+    ├── Site high-line for height; fans as possible air channels
+    ├── Courses and races on stored launch energy
+    └── Remote login from home (later; staff stay on site)
 ```
 
 ## Documents
@@ -95,3 +102,4 @@ tow-glide
 | 12 | [Technology development ladder](12-technology-development-ladder.md) |
 | 13 | [Commercial pathways](13-commercial-pathways.md) |
 | 14 | [Long-term platform vision](14-long-term-platform-vision.md) |
+| 15 | [FPV glider venue](15-fpv-glider-venue.md) |

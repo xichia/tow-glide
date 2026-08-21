@@ -67,6 +67,7 @@ Below ~A$200 the product may feel like a toy; above ~A$700 it competes with anot
 
 - Gliding clubs
 - Aerospace-sports centres
+- [FPV glider venue](15-fpv-glider-venue.md) — hourly public use of a motorless fleet
 - Training
 - Youth / STEM programs
 - Universities
@@ -82,6 +83,7 @@ Below ~A$200 the product may feel like a toy; above ~A$700 it competes with anot
 | Drone owners (consumer) | Foam FPV glider and release, flown behind their existing drone | Kits, larger spans and instrumented versions |
 | Gliding clubs | Lower-cost, quieter launches: winch first, then electric tug | Higher launch rates and less fuel use |
 | Aerospace-sports centres | The [public centre](05-public-aerospace-sports-centre.md) model | Recurring fly, learn and build programmes |
+| FPV glider venue | Fleet of motorless FPV gliders, hourly public use, site launch | Courses, races and remote home slots; optional tugs |
 | Training | Two-seat aircraft and predictable launches | Instructor pathway |
 | Youth / STEM | [RC demonstrator](09-rc-technology-demonstrator.md) kits and workshops | Routes into certificates and engineering |
 | Universities | Tow-dynamics and autonomy data | Larger unmanned demonstrators |
@@ -94,6 +96,9 @@ Below ~A$200 the product may feel like a toy; above ~A$700 it competes with anot
 
 Do not begin with cargo or occupied autonomous aerotow. Begin with the drone-owner glider, clubs, STEM and RC data. The consumer product and the demonstrator use the same airframe. Revenue and evidence should progress up the same [development ladder](12-technology-development-ladder.md) as the hardware.
 
+A [park or warehouse FPV venue](15-fpv-glider-venue.md) is a later use of that airframe, not a substitute for selling it.
+
 ## Next
 
+- [15. FPV glider venue](15-fpv-glider-venue.md)
 - [14. Long-term platform vision](14-long-term-platform-vision.md)
