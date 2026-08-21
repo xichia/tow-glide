@@ -1,6 +1,6 @@
 # 6. Participant pathway
 
-A single flying track from walk-in to advanced aerospace work.
+A clear flying route, from a first visit to advanced aerospace participation.
 
 ```
 Member of public
@@ -24,18 +24,18 @@ Advanced aerospace participation
 
 | Step | Purpose |
 |------|---------|
-| Member of public | No prior aviation identity required |
-| Introductory flight | Proof that this is real flying, not a simulator |
-| Dual instruction | Control, lookout, launch and landing with an instructor |
-| Supervised training | Repeated circuits, winch and/or aerotow, emergency cases |
-| First solo | Competency gate, not a marketing event |
-| Glider Pilot Certificate pathway | Formal qualification against existing standards |
-| Soaring / cross-country | The sport after the certificate |
-| Advanced aerospace participation | Instructing, contest flying, UAV ops, engineering, tug development |
+| Member of public | No aviation background is required. |
+| Introductory flight | Shows that this is real flying, not a simulator. |
+| Dual instruction | Practises control, lookout, launch and landing with an instructor. |
+| Supervised training | Builds experience with circuits, winch and/or aerotow, and emergency scenarios. |
+| First solo | A competence gate, not a marketing event. |
+| Glider Pilot Certificate pathway | Works toward formal qualification under existing standards. |
+| Soaring / cross-country | Explores the sport beyond the certificate. |
+| Advanced aerospace participation | Can include instructing, competition flying, UAV operations, engineering and tug development. |
 
 ## Non-negotiable
 
-The pathway uses existing training and safety standards. Lower cost and new launch tech do not create a shortcut around competency.
+The pathway uses existing training and safety standards. Lower costs and new launch technology do not create a shortcut around competence.
 
 See [7. Safety architecture](07-safety-architecture.md) and [5. Public aerospace-sports centre](05-public-aerospace-sports-centre.md).
 

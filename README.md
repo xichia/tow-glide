@@ -1,25 +1,25 @@
 # Tow-Glide
 
-**Public-access aerospace and autonomous towing ecosystem**
+**Making gliding and aerospace more accessible with reusable electric launch aircraft**
 
-Separate propulsion from the payload aircraft. A reusable electric tug supplies takeoff and climb energy; the towed aircraft releases and continues independently. The tug returns and is reused.
+Tow-Glide separates the aircraft that provides power from the aircraft that carries the person, cargo or research equipment. A reusable electric **tug** provides the energy for take-off and climb. The **towed aircraft** then releases, continues its own flight, and lands independently. The tug returns to be used again.
 
-This repository holds the idea tree: vision, launch technologies, applications, safety, RC demonstrators, and the long-term platform.
+This repository explains the idea: its purpose, launch methods, possible uses, safety approach, RC demonstrator and long-term direction.
 
-The first product is a foam, no-motor FPV glider for people who already own a drone. The customer already owns the tug.
+The first product is a foam, motorless first-person-view (FPV) glider for people who already own a suitable drone. In this first use case, the customer’s drone is the tug.
 
 | Path | What belongs there |
 | --- | --- |
-| [`md/`](md/README.md) | Idea tree (markdown) |
-| [`docs/`](docs/README.md) | Everything that is not markdown |
-| [`AGENTS.md`](AGENTS.md) | Rules for agents working in this repo |
+| [`md/`](md/README.md) | The written concept, organised as an idea tree |
+| [`docs/`](docs/README.md) | Supporting files such as drawings and PDFs |
+| [`AGENTS.md`](AGENTS.md) | Working rules for contributors and agents |
 
 ## Artefacts
 
 | File | What it is |
 | --- | --- |
-| [Investment proposal](docs/proposals/tow-glide-foam-glider-investment-proposal.pdf) | Seed memo for the consumer glider. Figures are a working model. |
-| [Promotional blueprints](docs/blueprints/tow-glide-promotional-blueprints.pdf) | Five A3 sheets, product pitch first. Not manufacturing drawings. |
+| [Investment proposal](docs/proposals/tow-glide-foam-glider-investment-proposal.pdf) | Seed memo for the consumer glider. Its figures are an illustrative working model, not a forecast. |
+| [Promotional blueprints](docs/blueprints/tow-glide-promotional-blueprints.pdf) | Five A3 sheets that explain the product. They are not manufacturing drawings. |
 
 ## Folder tree
 

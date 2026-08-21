@@ -1,14 +1,14 @@
 # 9. RC technology demonstrator
 
-The first hardware that should exist. Cheap enough to crash, instrumented enough to teach tow dynamics.
+The first hardware to build: affordable enough to learn from mistakes, and capable enough to teach us how the tow behaves.
 
 ## Purpose
 
-- Low-cost proof of concept
-- Study tow dynamics
-- Test releases
-- Develop FPV operation
-- Generate flight data
+- Provide a low-cost proof of concept
+- Study tow dynamics (how the rope and aircraft behave together)
+- Test the release mechanism
+- Develop first-person-view (FPV) flying practice
+- Collect flight data
 
 ## Tug
 
@@ -17,17 +17,17 @@ The first hardware that should exist. Cheap enough to crash, instrumented enough
 - Tow attachment
 - Reusable
 
-A multirotor is the wrong long-term tug and the right first tug. Hover, position and abort are easy. Tow-load and release lessons transfer to fixed-wing later.
+A conventional multirotor is not the intended long-term tug, but it is the right first tug. It can hover, hold position and abort easily. Lessons about tow loads and release can later transfer to fixed-wing aircraft.
 
 ## Towed glider
 
 - ~1.2 m wingspan
-- EPP / EPO foam
-- ~350–470 g target
+- EPP / EPO foam (tough, flexible model-aircraft foam)
+- ~350–470 g mass
 - **No motor**
 - Carbon reinforcement
 
-Unpowered on purpose. If it climbs, the tug did the work.
+It is deliberately unpowered. If it climbs, the tug has done the work.
 
 ### Flight controls
 
@@ -36,7 +36,7 @@ Unpowered on purpose. If it climbs, the tug did the work.
 - Elevator
 - Rudder
 
-Four surfaces, conventional layout. Enough authority for tow tracking and a proper landing.
+This conventional four-surface layout provides enough control for tracking the tow and landing properly.
 
 ### Tow system
 
@@ -45,15 +45,15 @@ Four surfaces, conventional layout. Enough authority for tow tracking and a prop
 - Metal release pin
 - Dedicated release servo
 
-The release is a first-class subsystem, not a hook glued to foam. Load path into the airframe matters as much as the pin.
+The release is a core system, not a hook glued to foam. How the towing load passes into the airframe matters as much as the release pin itself.
 
 ### FPV
 
 - Forward camera
-- 5.8 GHz analog VTX
+- 5.8 GHz analog video transmitter (VTX)
 - Independent video link
 
-Video is independent of the control link. A lost picture is not a lost aircraft.
+The video link is separate from the radio-control link. Losing the picture does not mean losing control of the aircraft.
 
 ### Control
 
@@ -63,17 +63,17 @@ Video is independent of the control link. A lost picture is not a lost aircraft.
 
 ### Power
 
-- 2S ~850 mAh LiPo
-- BEC / regulator
+- 2S ~850 mAh lithium-polymer (LiPo) battery
+- BEC / regulator (power supply for onboard electronics)
 - No propulsion load
 
-The pack only feeds receiver, servos, camera and VTX.
+The battery only powers the receiver, servos, camera and video transmitter.
 
 ## Why this airframe
 
-Small enough for a park or club field. Heavy enough to tow honestly. Soft enough to survive the early stages in [section 10](10-rc-prototype-development.md). Cost target in [section 11](11-rc-prototype-economics.md).
+It is small enough for a park or club field, substantial enough to behave realistically under tow, and forgiving enough for the early stages in [section 10](10-rc-prototype-development.md). See [section 11](11-rc-prototype-economics.md) for the cost target.
 
-The same airframe is the first consumer product: sell the glider to people who already own a drone. See [13. Commercial pathways](13-commercial-pathways.md).
+The same airframe is also the first consumer product: a glider for people who already own a suitable drone. See [13. Commercial pathways](13-commercial-pathways.md).
 
 ## Next
 

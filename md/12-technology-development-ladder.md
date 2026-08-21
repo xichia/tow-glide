@@ -1,6 +1,6 @@
 # 12. Technology development ladder
 
-Scale is earned. Each rung keeps the same principle and changes only the vehicle class and the regulatory burden.
+Scale must be earned. Each rung keeps the same principle while changing the aircraft class and regulatory burden.
 
 ```
 RC foam glider
@@ -29,15 +29,15 @@ Potential occupied autonomous aerotow
 | Rung | Question answered |
 |------|-------------------|
 | RC foam glider | Does the unpowered airframe fly? |
-| Drone aerotow | Can a reusable tug supply climb energy? |
-| FPV aerotow | Can a human fly the glider through tow, release and landing from onboard view? |
-| Instrumented aerotow | What are the real loads, slack events and paths? |
-| Autonomous RC aerotow | Can software hold a corridor and manage release at toy scale? |
-| Larger unmanned demonstrator | Do the same answers survive mass, inertia and weather? |
-| Electric piloted tug | Can a quiet electric tug meet the existing aerotow benchmark with a human aboard the tug? |
+| Drone aerotow | Can a reusable tug provide climb energy? |
+| FPV aerotow | Can a person fly the glider through tow, release and landing from the onboard view? |
+| Instrumented aerotow | What are the actual loads, slack events and flight paths? |
+| Autonomous RC aerotow | Can software keep the tow in a corridor and manage release at model-aircraft scale? |
+| Larger unmanned demonstrator | Do the earlier answers still hold with greater mass, inertia and weather exposure? |
+| Electric piloted tug | Can a quiet electric tug meet the established aerotow standard with a pilot aboard the tug? |
 | Full-scale autonomous tug research | Can the tug fly itself while a human still flies the glider? |
-| Regulatory demonstration | Can this be shown to a regulator as a defined, abortable operation? |
-| Occupied autonomous aerotow | Only after the rung above is real |
+| Regulatory demonstration | Can this be presented to a regulator as a defined operation with clear abort paths? |
+| Occupied autonomous aerotow | This is considered only after the rung above is complete. |
 
 ## Mapping to other sections
 

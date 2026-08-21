@@ -1,29 +1,29 @@
 # 3. Launch technologies
 
-Four launch methods, stacked from cheapest training infrastructure to full autonomy. Each step is a working operation, not a discarded prototype.
+Four launch methods build from simple training infrastructure toward autonomy. Each step should remain useful in its own right; it is not a disposable prototype.
 
 ## Electric winch
 
-- Ground based
+- Ground-based launch
 - Low operating cost
-- Initial training
+- Useful for initial training
 
-The on-ramp. Teaches launch discipline, cable awareness and circuit flying without a tug in the air. Stays useful even after aerotow is online.
+The starting point. An electric winch teaches launch discipline, cable awareness and circuit flying without a tug in the air. It remains useful after aerotow begins.
 
 ## Piloted aerotow
 
-- Conventional tug
+- Conventional tug aircraft
 - Existing operational benchmark
 
-The reference standard. Every later tug is judged against how a human-piloted aerotow already works: rope position, wave-off, release, and emergency break.
+This is the reference standard. Later tug designs should be judged against established human-piloted aerotow practice: rope position, wave-off, release and emergency separation.
 
 ## Electric piloted tug
 
 - Lower noise
 - Electric propulsion
-- Data collection for autonomy
+- Data collection that can support later autonomy research
 
-The bridge. Quiet enough for public sites; instrumented enough to record tow loads, paths and release events that autonomy will later need.
+This is the bridge between conventional aerotow and autonomy research. It can be quieter for public sites and record tow loads, flight paths and release events.
 
 ## Autonomous electric tug
 
@@ -35,7 +35,7 @@ The bridge. Quiet enough for public sites; instrumented enough to record tow loa
 - Return to base
 - Automated landing
 
-The destination for launch operations. The human remains in the towed aircraft (for occupied flight). The tug flies a defined corridor, watches the rope, manages release, and recycles itself.
+This is the long-term research destination for launch operations. For occupied flight, the human remains in control of the towed aircraft. The tug would fly within a defined corridor, monitor the tow, manage its side of the release and return for reuse.
 
 ## Progression
 

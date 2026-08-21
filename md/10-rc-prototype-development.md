@@ -1,30 +1,30 @@
 # 10. RC prototype development
 
-Seven stages. Each stage has one new risk. Do not stack new risks.
+Seven stages, each introducing one new risk. Do not introduce several new risks in the same flight.
 
 ## Stage 1 — Hand-launched passive glider
 
-Prove the airframe flies. No radio, no tow, no camera. Trim, CG, and structural survival.
+Confirm that the airframe flies. There is no radio, tow or camera at this stage. Check trim, centre of gravity (CG) and structural durability.
 
 ## Stage 2 — RC-controlled glider
 
-Add surfaces and a receiver. Prove it can be landed on purpose.
+Add control surfaces and a receiver. Confirm that it can be deliberately landed.
 
-## Stage 3 — FPV glider
+## Stage 3 — First-person-view (FPV) glider
 
-Add camera and VTX. Prove the independent video link and cockpit workload before anything is on a rope.
+Add the camera and video transmitter. Confirm the independent video link and the pilot’s workload before attaching a tow rope.
 
 ## Stage 4 — Low-energy tow testing
 
-Short, low, slow tows. Study rope geometry, slack and oscillation. Release remains a ground or very low-commitment event.
+Use short, low and slow tows. Study the rope’s shape, slack and oscillation. Keep release testing on the ground or at very low commitment.
 
 ## Stage 5 — Remote release testing
 
-The dedicated release servo and metal pin become the point of the flight. Confirm release under load, under slack, and as an abort.
+At this stage the dedicated release servo and metal pin are the focus. Confirm that the glider can release under load, when the rope is slack and as an abort.
 
 ## Stage 6 — Full tow → release → FPV landing
 
-The complete RC mission. Tug climbs, glider releases, FPV circuit, landing. This is the demonstrator’s “it works” gate.
+This is the complete RC mission: tug climbs, glider releases, pilot flies an FPV circuit and the glider lands. It is the demonstrator’s first complete-system gate.
 
 ## Stage 7 — Autonomy research payload
 
@@ -35,11 +35,11 @@ The complete RC mission. Tug climbs, glider releases, FPV circuit, landing. This
 - Stabilization
 - Autonomous recovery / soaring research
 
-Only after Stage 6 is boring. Instrumentation and autonomy are added to a known airframe, not invented during first tows.
+Only begin this once Stage 6 is routine. Add instrumentation and autonomy to an airframe that is already understood, rather than developing them during the first tows.
 
 ## Gate rule
 
-A stage is finished when the new risk is understood, not when a single lucky flight succeeds. Failures stay at the current stage.
+A stage is complete when its new risk is understood, not when one lucky flight succeeds. Any failure is investigated at the current stage.
 
 Next scale: [12. Technology development ladder](12-technology-development-ladder.md).
 

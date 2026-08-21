@@ -1,6 +1,6 @@
 # 11. RC prototype economics
 
-The demonstrator has to be cheap enough to iterate. These are target bands in Australian dollars, not quotes.
+The demonstrator must be affordable enough to build, test and improve repeatedly. These are target ranges in Australian dollars, not supplier quotes.
 
 ## Airframe bill
 
@@ -19,19 +19,19 @@ The demonstrator has to be cheap enough to iterate. These are target bands in Au
 
 **~A$200–300**
 
-That band is the design constraint. If the glider drifts above it, simplify before adding capability.
+That range is a design constraint. If the glider costs more than this, simplify it before adding capability.
 
 ## What this number is for
 
-This is **prototype bill of materials**, not the sticker. One-off hobby parts at this band become a street price later.
+This is the **prototype bill of materials**, not the retail price. A product built from one-off hobby parts at this cost will have a higher street price.
 
-- Lets a public centre or STEM program build several, not one precious prototype
-- Makes crash-and-learn compatible with [development stages 1–6](10-rc-prototype-development.md)
-- Keeps the first proof of the [technology principle](02-technology-principle.md) inside club / workshop money
+- Lets a public centre or STEM programme build several rather than one precious prototype
+- Makes learning from crashes compatible with [development stages 1–6](10-rc-prototype-development.md)
+- Keeps the first proof of the [technology principle](02-technology-principle.md) within a club or workshop budget
 
-The tug (conventional multirotor with excess thrust) is budgeted separately. The customer, club, or student already owns it.
+The tug—a conventional multirotor with excess thrust—is budgeted separately. The customer, club or student is assumed to already own it.
 
-Recommended retail SKUs are in [13. Commercial pathways](13-commercial-pathways.md). Do not treat A$200–300 as the box price.
+Recommended product versions are in [13. Commercial pathways](13-commercial-pathways.md). A$200–300 is not the price on the box.
 
 ## Next
 

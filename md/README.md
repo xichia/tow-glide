@@ -1,6 +1,8 @@
-# Idea tree
+# Tow-Glide idea tree
 
-Public-access aerospace and autonomous towing ecosystem.
+This is the plain-language map of the Tow-Glide concept. Start with the core vision, then follow the numbered notes to see how the first RC glider relates to the longer-term research programme.
+
+In this documentation, a **tug** is the reusable powered aircraft that supplies take-off and climb energy. A **towed aircraft** is the glider or other aircraft that releases and continues its own flight.
 
 ```
 tow-glide
@@ -22,7 +24,7 @@ tow-glide
 │       ├── Towed aircraft continues independently
 │       └── Tug returns and is reused
 │
-├── 3. Launch technologies
+├── 3. Launch methods
 │   ├── Electric winch
 │   ├── Piloted aerotow
 │   ├── Electric piloted tug
@@ -44,7 +46,7 @@ tow-glide
 │   └── Public → intro → dual → solo → certificate → soaring → advanced
 │
 ├── 7. Safety architecture
-│   └── Pilot control, independent release, corridors, redundancy, progressive test
+│   └── Pilot control, independent release, defined corridors, redundancy, progressive testing
 │
 ├── 8. Electric touring aircraft research
 │   ├── Problem: climb batteries become dead mass in cruise
@@ -58,7 +60,7 @@ tow-glide
 │   └── Towed glider
 │
 ├── 10. RC prototype development
-│   └── Stages 1–7: hand launch → autonomous recovery/soaring
+│   └── Stages 1–7: hand launch → autonomous recovery and soaring research
 │
 ├── 11. RC prototype economics
 │   └── Prototype BOM ~A$200–300 (not the sticker)
@@ -67,8 +69,8 @@ tow-glide
 │   └── RC foam → occupied autonomous aerotow
 │
 ├── 13. Commercial pathways
-│   ├── First product: drone-towed FPV glider (existing drone owners)
-│   ├── Hero SKU: PNP-FPV ~A$379 inc GST
+│   ├── First product: drone-towed FPV glider for existing drone owners
+│   ├── Lead SKU: PNP-FPV, A$379 inc GST (working target)
 │   └── Clubs, centres, STEM, UAV, cargo, electric aviation
 │
 └── 14. Long-term platform vision

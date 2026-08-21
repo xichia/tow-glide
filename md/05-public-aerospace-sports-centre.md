@@ -1,6 +1,6 @@
 # 5. Public aerospace-sports centre
 
-A site the public can walk into. Flying is one of four activities, not the only one.
+A place the public can visit. Flying is one of four connected activities, not the only one.
 
 ## Fly
 
@@ -10,7 +10,7 @@ A site the public can walk into. Flying is one of four activities, not the only 
 - Soaring
 - Competitions
 
-The airside product. Winch and tug operations sit behind this list, not in front of it.
+This is the flying side of the centre. Winch and tug operations support these activities rather than being the main attraction.
 
 ## Learn
 
@@ -21,7 +21,7 @@ The airside product. Winch and tug operations sit behind this list, not in front
 - Flight controls
 - Aviation safety
 
-Classroom and briefing content that makes the flying intelligible. Same topics scale from school groups to instructor courses.
+Classroom and briefing material makes the flying easier to understand. The same topics can work for school groups and instructor courses.
 
 ## Build
 
@@ -31,17 +31,17 @@ Classroom and briefing content that makes the flying intelligible. Same topics s
 - Avionics
 - Autonomous systems
 
-Workshop time. The RC demonstrator in [section 9](09-rc-technology-demonstrator.md) is also a public build project, not only an internal prototype.
+This is hands-on workshop time. The RC demonstrator in [section 9](09-rc-technology-demonstrator.md) can be a public build project, not just an internal prototype.
 
 ## Develop
 
 - Glider pilots
 - Engineers
-- UAV operators
+- unmanned aerial vehicle (UAV) operators
 - Technicians
 - Aerospace professionals
 
-The output of the centre is people, not just flights. The [participant pathway](06-participant-pathway.md) is the flying track; this list is the wider talent track.
+The centre’s outcome is people with skills, not simply flights completed. The [participant pathway](06-participant-pathway.md) describes the flying route; this is the broader skills route.
 
 ## How the four sit together
 
@@ -55,7 +55,7 @@ The output of the centre is people, not just flights. The [participant pathway](
      (hardware)            (people)
 ```
 
-Recreation funds visibility. STEM and R&D fund depth. Shared electric launch infrastructure serves all four.
+Recreation creates public visibility. STEM education and research and development (R&D) create depth. Shared electric launch infrastructure can serve all four activities.
 
 ## Next
 

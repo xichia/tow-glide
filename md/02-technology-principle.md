@@ -2,7 +2,7 @@
 
 ## Separate propulsion from payload aircraft
 
-The core idea is architectural, not incremental. Do not put takeoff and climb energy on every aircraft that only needs it for a few minutes.
+The key idea is simple: do not put take-off and climb energy on every aircraft when it only needs that energy for a few minutes.
 
 ```
 Powered reusable tug
@@ -22,17 +22,17 @@ Tug returns and is reused
 
 | Role | Owns | Does not own |
 |------|------|----------------|
-| **Tug** | Propulsion, climb energy, tow management, reuse cycle | The mission after release |
-| **Towed aircraft** | Flight after release, payload or pilot, its own landing | The energy to get to altitude |
+| **Tug** | Propulsion, climb energy, tow management and the reuse cycle | The mission after release |
+| **Towed aircraft** | Flight after release, its pilot or payload, and its own landing | The energy used to reach altitude |
 
 ## Consequences
 
-- The tug is capital-intensive, electric, and flown many times per day
-- The towed aircraft stays simpler, quieter and cheaper to own
-- Failure modes can be isolated: independent mechanical release, tug abort, glider continue
-- The same tug family can serve sport gliders, cargo gliders and research airframes
+- The tug is the shared, reusable asset. It can be electric and flown many times a day.
+- The towed aircraft can be simpler, quieter and cheaper to own.
+- Safety functions can be separated: the glider has an independent mechanical release; the tug can abort; the glider can continue or land.
+- One tug family could support sport gliders, cargo gliders and research aircraft.
 
-This is the same idea at every scale: RC foam, unmanned demonstrator, piloted electric tug, and eventual autonomous occupied aerotow.
+The same principle applies at every scale: RC foam aircraft, unmanned demonstrators, a piloted electric tug and, only much later, research into occupied autonomous aerotow.
 
 ## Next
 

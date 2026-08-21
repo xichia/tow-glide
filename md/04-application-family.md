@@ -1,6 +1,6 @@
 # 4. Application family
 
-One launch architecture, four payloads.
+One launch architecture can support four kinds of towed aircraft.
 
 ## A. Sport gliding
 
@@ -9,7 +9,7 @@ One launch architecture, four payloads.
 - Cross-country soaring
 - Competition
 
-The first and most public application. Training, club flying and contest launch from the same tug pool.
+This is the first and most public application. Training, club flying and competition launches could use the same pool of tugs.
 
 ## B. Cargo / delivery gliders
 
@@ -19,7 +19,7 @@ The first and most public application. Training, club flying and contest launch 
 - Autonomous glide
 - Cargo delivery
 
-The tug supplies altitude and heading. The cargo airframe is a glider: no climb motor, no climb battery. Recovery of the empty glider is a separate problem from delivery.
+The tug supplies altitude and heading. The cargo aircraft is a glider, with no climb motor or climb battery. Recovering an empty cargo glider is a separate challenge from making the delivery.
 
 ## C. Skydiving — long-term concept
 
@@ -29,7 +29,7 @@ The tug supplies altitude and heading. The cargo airframe is a glider: no climb 
 - Skydivers exit
 - Carrier recovered separately
 
-Not a near-term product. It exists in the tree so the tug architecture is not designed only around sailplanes. Occupied jump-carrier work sits after regulatory demonstration.
+This is not a near-term product. It is included so the tug architecture is not designed only for sailplanes. Any occupied jump-carrier work comes after regulatory demonstration.
 
 ## D. Experimental / research
 
@@ -39,16 +39,16 @@ Not a near-term product. It exists in the tree so the tug architecture is not de
 - Flight-control research
 - University / STEM programs
 
-The cheapest way to move the whole stack forward. RC and university airframes generate tow-dynamics data long before anyone occupies a tug.
+This is the most affordable way to advance the wider programme. RC and university aircraft can provide tow-dynamics data long before anyone occupies a tug.
 
 ## Shared requirement
 
 Every application assumes:
 
 1. A reusable tug
-2. A clean release
-3. Independent continuation of the towed vehicle
-4. A recovery path for both sides
+2. A reliable release
+3. The ability for the towed aircraft to continue independently
+4. A recovery plan for both aircraft
 
 ## Next
 

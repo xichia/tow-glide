@@ -2,7 +2,7 @@
 
 ## Reusable electric aerial infrastructure
 
-The end state is not “a better glider tug.” It is a class of shared machines that put energy into the air so individual aircraft do not have to carry it.
+The long-term goal is not simply a better glider tug. It is a family of shared machines that provide energy for flight, so individual aircraft do not all have to carry it.
 
 ```
 Reusable electric aerial infrastructure
@@ -19,7 +19,7 @@ Reusable electric aerial infrastructure
 
 ## What “platform” means here
 
-One tug family, many payloads. Sport, cargo, research and (eventually) jump-carrier operations share:
+One tug family could support many kinds of towed aircraft. Sport, cargo, research and, eventually, jump-carrier operations could share:
 
 - electric propulsion
 - automated or assisted tow management
@@ -29,9 +29,9 @@ One tug family, many payloads. Sport, cargo, research and (eventually) jump-carr
 
 ## The sentence that must still be true
 
-If the infrastructure works, most aircraft in this ecosystem should not need their own climb motor or their own climb battery.
+If the infrastructure works, most aircraft in this ecosystem should not need their own climb motor or climb battery.
 
-That is the same sentence as [section 2](02-technology-principle.md), written at city-and-club scale instead of airframe scale.
+This is the same principle as [section 2](02-technology-principle.md), applied to a whole club or public site instead of one aircraft.
 
 ## Back to the start
 
