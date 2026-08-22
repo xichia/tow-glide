@@ -73,7 +73,7 @@ The battery only powers the receiver, servos, camera and video transmitter.
 
 It is small enough for a park or club field, substantial enough to behave realistically under tow, and forgiving enough for the early stages in [section 10](10-rc-prototype-development.md). See [section 11](11-rc-prototype-economics.md) for the cost target.
 
-The same airframe is also the first consumer product: a glider for people who already own a suitable drone. See [13. Commercial pathways](13-commercial-pathways.md). A fleet of the same gliders can also be rented by the hour at a [park, shed or warehouse venue](15-fpv-glider-venue.md).
+The same airframe is also the first consumer product: a glider for people who already own a suitable drone. See [13. Commercial pathways](../05-scale/13-commercial-pathways.md). A fleet of the same gliders can also be rented by the hour at a [park, shed or warehouse venue](../05-scale/15-fpv-glider-venue.md).
 
 ## Next
 

@@ -27,8 +27,8 @@ The glider’s mechanical release is the final authority.
 
 ## Test discipline
 
-See [10. RC prototype development](10-rc-prototype-development.md) and [12. Technology development ladder](12-technology-development-ladder.md). A convincing demonstration does not justify skipping an earlier stage.
+See [10. RC prototype development](../04-rc-demonstrator/10-rc-prototype-development.md) and [12. Technology development ladder](../05-scale/12-technology-development-ladder.md). A convincing demonstration does not justify skipping an earlier stage.
 
 ## Next
 
-- [8. Electric long-distance aircraft](08-electric-long-distance-aircraft.md)
+- [8. Electric long-distance aircraft](../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md)

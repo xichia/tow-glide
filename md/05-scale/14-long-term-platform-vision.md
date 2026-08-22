@@ -32,12 +32,12 @@ One tug family could support many kinds of towed aircraft. Sport, cargo, researc
 
 If the infrastructure works, most aircraft in this ecosystem should not need their own climb motor or climb battery.
 
-They may still carry a cruise motor. Climb and cruise no longer have to share one compromise powerplant. That case is [section 8](08-electric-long-distance-aircraft.md).
+They may still carry a cruise motor. Climb and cruise no longer have to share one compromise powerplant. That case is [section 8](../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md).
 
-This is the same principle as [section 2](02-technology-principle.md), applied to a whole club or public site instead of one aircraft.
+This is the same principle as [section 2](../01-principle/02-technology-principle.md), applied to a whole club or public site instead of one aircraft.
 
 ## Next
 
 - [15. FPV glider venue](15-fpv-glider-venue.md) — a nearer public use of the RC glider
-- [1. Core vision](01-core-vision.md)
-- [Idea tree](README.md)
+- [1. Core vision](../01-principle/01-core-vision.md)
+- [Idea tree](../README.md)

@@ -8,7 +8,7 @@
 
 Tow-Glide separates the aircraft that provides power from the aircraft that carries the person, cargo or research equipment. A reusable electric **tug** provides the energy for take-off and climb. The **towed aircraft** then releases, continues its own flight, and lands independently. The tug returns to be used again.
 
-That split is also a way to stop asking one electric powerplant to climb and cruise. Climb wants large propellers and high power for a few minutes; cruise wants modest, efficient propulsion for the rest of the flight. A tug can keep the climb kit and reuse it. A long-distance electric aircraft can keep only what cruise needs — or no motor at all, if it is a glider. See [electric long-distance aircraft](md/08-electric-long-distance-aircraft.md).
+That split is also a way to stop asking one electric powerplant to climb and cruise. Climb wants large propellers and high power for a few minutes; cruise wants modest, efficient propulsion for the rest of the flight. A tug can keep the climb kit and reuse it. A long-distance electric aircraft can keep only what cruise needs — or no motor at all, if it is a glider. See [electric long-distance aircraft](md/03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md).
 
 This repository explains the idea: its purpose, launch methods, possible uses, safety approach, RC demonstrator and long-term direction.
 
@@ -16,7 +16,7 @@ The first product is a foam, motorless first-person-view (FPV) glider for people
 
 | Path | What belongs there |
 | --- | --- |
-| [`md/`](md/README.md) | The written concept, organised as an idea tree |
+| [`md/`](md/README.md) | The written concept, grouped by the idea-tree arc |
 | [`docs/`](docs/README.md) | Supporting files such as drawings and PDFs |
 | [`AGENTS.md`](AGENTS.md) | Working rules for contributors and agents |
 
@@ -29,7 +29,7 @@ The first product is a foam, motorless first-person-view (FPV) glider for people
 
 ## Folder tree
 
-Notes stay flat and numbered in `md/`. Artefacts sit in named folders under `docs/`. The idea tree in [`md/README.md`](md/README.md) groups the numbered walk.
+Concept notes live in `md/` folders that match the idea-tree arc. Artefacts sit in named folders under `docs/`.
 
 ```
 tow-glide
@@ -37,21 +37,26 @@ tow-glide
 ├── AGENTS.md
 ├── md/
 │   ├── README.md
-│   ├── 01-core-vision.md
-│   ├── 02-technology-principle.md
-│   ├── 03-launch-technologies.md
-│   ├── 04-application-family.md
-│   ├── 05-public-aerospace-sports-centre.md
-│   ├── 06-participant-pathway.md
-│   ├── 07-safety-architecture.md
-│   ├── 08-electric-long-distance-aircraft.md
-│   ├── 09-rc-technology-demonstrator.md
-│   ├── 10-rc-prototype-development.md
-│   ├── 11-rc-prototype-economics.md
-│   ├── 12-technology-development-ladder.md
-│   ├── 13-commercial-pathways.md
-│   ├── 14-long-term-platform-vision.md
-│   └── 15-fpv-glider-venue.md
+│   ├── 01-principle/
+│   │   ├── 01-core-vision.md
+│   │   └── 02-technology-principle.md
+│   ├── 02-launch-applications-people/
+│   │   ├── 03-launch-technologies.md
+│   │   ├── 04-application-family.md
+│   │   ├── 05-public-aerospace-sports-centre.md
+│   │   ├── 06-participant-pathway.md
+│   │   └── 07-safety-architecture.md
+│   ├── 03-electric-long-distance-aircraft/
+│   │   └── 08-electric-long-distance-aircraft.md
+│   ├── 04-rc-demonstrator/
+│   │   ├── 09-rc-technology-demonstrator.md
+│   │   ├── 10-rc-prototype-development.md
+│   │   └── 11-rc-prototype-economics.md
+│   └── 05-scale/
+│       ├── 12-technology-development-ladder.md
+│       ├── 13-commercial-pathways.md
+│       ├── 14-long-term-platform-vision.md
+│       └── 15-fpv-glider-venue.md
 └── docs/
     ├── README.md
     ├── proposals/
@@ -62,32 +67,32 @@ tow-glide
 
 **Principle**
 
-1. [Core vision](md/01-core-vision.md)
-2. [Technology principle](md/02-technology-principle.md)
+1. [Core vision](md/01-principle/01-core-vision.md)
+2. [Technology principle](md/01-principle/02-technology-principle.md)
 
 **Launch, applications and people**
 
-3. [Launch technologies](md/03-launch-technologies.md)
-4. [Application family](md/04-application-family.md)
-5. [Public aerospace-sports centre](md/05-public-aerospace-sports-centre.md)
-6. [Participant pathway](md/06-participant-pathway.md)
-7. [Safety architecture](md/07-safety-architecture.md)
+3. [Launch technologies](md/02-launch-applications-people/03-launch-technologies.md)
+4. [Application family](md/02-launch-applications-people/04-application-family.md)
+5. [Public aerospace-sports centre](md/02-launch-applications-people/05-public-aerospace-sports-centre.md)
+6. [Participant pathway](md/02-launch-applications-people/06-participant-pathway.md)
+7. [Safety architecture](md/02-launch-applications-people/07-safety-architecture.md)
 
 **Electric long-distance aircraft**
 
-8. [Electric long-distance aircraft](md/08-electric-long-distance-aircraft.md)
+8. [Electric long-distance aircraft](md/03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md)
 
 **RC demonstrator**
 
-9. [RC technology demonstrator](md/09-rc-technology-demonstrator.md)
-10. [RC prototype development](md/10-rc-prototype-development.md)
-11. [RC prototype economics](md/11-rc-prototype-economics.md)
+9. [RC technology demonstrator](md/04-rc-demonstrator/09-rc-technology-demonstrator.md)
+10. [RC prototype development](md/04-rc-demonstrator/10-rc-prototype-development.md)
+11. [RC prototype economics](md/04-rc-demonstrator/11-rc-prototype-economics.md)
 
 **Scale**
 
-12. [Technology development ladder](md/12-technology-development-ladder.md)
-13. [Commercial pathways](md/13-commercial-pathways.md)
-14. [Long-term platform vision](md/14-long-term-platform-vision.md)
-15. [FPV glider venue](md/15-fpv-glider-venue.md)
+12. [Technology development ladder](md/05-scale/12-technology-development-ladder.md)
+13. [Commercial pathways](md/05-scale/13-commercial-pathways.md)
+14. [Long-term platform vision](md/05-scale/14-long-term-platform-vision.md)
+15. [FPV glider venue](md/05-scale/15-fpv-glider-venue.md)
 
 Start at [md/README.md](md/README.md) for the full outline.

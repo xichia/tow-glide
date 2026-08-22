@@ -2,7 +2,7 @@
 
 The same principle—do not put climb energy, or climb-sized propulsion, on every aircraft for the whole flight—applied to touring and other long-distance electric aircraft rather than gliders.
 
-This is a major later use of the tug, not a near-term product. It does not replace the unpowered sport glider, and it does not skip the [development ladder](12-technology-development-ladder.md).
+This is a major later use of the tug, not a near-term product. It does not replace the unpowered sport glider, and it does not skip the [development ladder](../05-scale/12-technology-development-ladder.md).
 
 ## Two competing jobs
 
@@ -37,7 +37,7 @@ propulsion (or none, if it is a glider)
 Tug returns and is reused
 ```
 
-The tug can be designed for a hard, short climb and then reused. The towed aircraft can keep only a cruise powerplant — or no powerplant, which is the glider case already in [section 4](04-application-family.md).
+The tug can be designed for a hard, short climb and then reused. The towed aircraft can keep only a cruise powerplant — or no powerplant, which is the glider case already in [section 4](../02-launch-applications-people/04-application-family.md).
 
 The touring aircraft still has motors and propellers, but they are not the ones that did the climb. After release it flies on a pack and a powerplant matched to cruise. The climb hardware never boarded.
 
@@ -85,9 +85,9 @@ The assist vehicle is an aircraft in its own right, rather than a passive traile
 | What stays light | The glider | The touring aircraft after separation: no climb battery, and no climb-sized motors or propellers |
 | After release | Unpowered flight | Unpowered flight, or cruise on own efficient propulsion |
 
-These are research tracks, not near-term club operations. They raise the same safety questions: clean separation, independent recovery and no single point of dependence on the assist vehicle after release. An occupied touring aircraft still keeps [pilot control and an independent mechanical release](07-safety-architecture.md).
+These are research tracks, not near-term club operations. They raise the same safety questions: clean separation, independent recovery and no single point of dependence on the assist vehicle after release. An occupied touring aircraft still keeps [pilot control and an independent mechanical release](../02-launch-applications-people/07-safety-architecture.md).
 
 ## Next
 
-- [9. RC technology demonstrator](09-rc-technology-demonstrator.md)
-- [4. Application family](04-application-family.md)
+- [9. RC technology demonstrator](../04-rc-demonstrator/09-rc-technology-demonstrator.md)
+- [4. Application family](../02-launch-applications-people/04-application-family.md)

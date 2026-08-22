@@ -41,7 +41,7 @@ Only begin this once Stage 6 is routine. Add instrumentation and autonomy to an 
 
 A stage is complete when its new risk is understood, not when one lucky flight succeeds. Any failure is investigated at the current stage.
 
-Next scale: [12. Technology development ladder](12-technology-development-ladder.md).
+Next scale: [12. Technology development ladder](../05-scale/12-technology-development-ladder.md).
 
 ## Next
 

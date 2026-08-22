@@ -44,13 +44,13 @@ Electric winch  →  Piloted aerotow  →  Electric piloted tug  →  Autonomous
      training         benchmark              data + quiet              reusable service
 ```
 
-See also [12. Technology development ladder](12-technology-development-ladder.md).
+See also [12. Technology development ladder](../05-scale/12-technology-development-ladder.md).
 
 ## Site launch for the RC venue
 
-The four methods above are the launch progression for the wider programme. A park or warehouse [FPV glider venue](15-fpv-glider-venue.md) can also give the motorless glider height from a pole, shed-side wire or other high-line. That is local site infrastructure, not a fifth tug type. The glider still leaves the line on an independent mechanical release.
+The four methods above are the launch progression for the wider programme. A park or warehouse [FPV glider venue](../05-scale/15-fpv-glider-venue.md) can also give the motorless glider height from a pole, shed-side wire or other high-line. That is local site infrastructure, not a fifth tug type. The glider still leaves the line on an independent mechanical release.
 
 ## Next
 
 - [4. Application family](04-application-family.md)
-- [15. FPV glider venue](15-fpv-glider-venue.md)
+- [15. FPV glider venue](../05-scale/15-fpv-glider-venue.md)

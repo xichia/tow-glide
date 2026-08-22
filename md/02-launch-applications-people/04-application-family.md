@@ -51,7 +51,7 @@ This is the most affordable way to advance the wider programme. RC and universit
 
 The tug can use large propellers and motors that output high power for a few minutes. The towed aircraft can keep a smaller, cruise-matched powerplant — or none. Climb batteries need not ride along as dead mass.
 
-This is the same tug as applications A–D, not a separate programme. Occupied touring stays on the [research track in section 8](08-electric-long-distance-aircraft.md). It is not a near-term product, and it does not relax the safety rules used for sport gliding.
+This is the same tug as applications A–D, not a separate programme. Occupied touring stays on the [research track in section 8](../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md). It is not a near-term product, and it does not relax the safety rules used for sport gliding.
 
 ## Shared requirement
 
@@ -62,11 +62,11 @@ Every application above assumes:
 3. The ability for the towed aircraft to continue independently
 4. A recovery plan for both aircraft
 
-A public [FPV glider venue](15-fpv-glider-venue.md) can fly the same RC glider without a tug, using a site high-line instead. That is a commercial use of the RC airframe, not a sixth towed-aircraft type, and it does not change the tug requirement for A–E.
+A public [FPV glider venue](../05-scale/15-fpv-glider-venue.md) can fly the same RC glider without a tug, using a site high-line instead. That is a commercial use of the RC airframe, not a sixth towed-aircraft type, and it does not change the tug requirement for A–E.
 
 ## Next
 
 - [5. Public aerospace-sports centre](05-public-aerospace-sports-centre.md)
-- [8. Electric long-distance aircraft](08-electric-long-distance-aircraft.md)
-- [9. RC technology demonstrator](09-rc-technology-demonstrator.md)
-- [15. FPV glider venue](15-fpv-glider-venue.md)
+- [8. Electric long-distance aircraft](../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md)
+- [9. RC technology demonstrator](../04-rc-demonstrator/09-rc-technology-demonstrator.md)
+- [15. FPV glider venue](../05-scale/15-fpv-glider-venue.md)

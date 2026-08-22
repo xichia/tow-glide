@@ -10,7 +10,7 @@ Read [README.md](README.md) and [md/README.md](md/README.md) before editing. Do 
 
 | Path | Put here | Do not put here |
 | --- | --- | --- |
-| `md/` | Concept notes and the numbered idea tree | Spreadsheets, PDFs, CAD, models, photos, data, images |
+| `md/` | Concept notes, grouped in folders that match the idea-tree arc | Spreadsheets, PDFs, CAD, models, photos, data, images |
 | `docs/` | Non-markdown project files (drawings, photos, CAD, data, sheets). Keep the folder README as a pointer only. | Concept prose or a second copy of the `md/` tree |
 | repo root | `README.md`, `AGENTS.md` only | Idea notes, binaries, generated assets |
 
@@ -29,7 +29,7 @@ Do not rewrite these away to make a later idea easier.
 - The human in an occupied towed aircraft retains aircraft control.
 - The glider’s tow release is independent and mechanical. It must not depend on tug software, a tug radio command, tug electrical power, or a working data link.
 - Accessibility does not create a shortcut around training, competency, or safety standards.
-- Scale is earned. Do not skip a rung on the [development ladder](md/12-technology-development-ladder.md) because a demo looks good.
+- Scale is earned. Do not skip a rung on the [development ladder](md/05-scale/12-technology-development-ladder.md) because a demo looks good.
 - Cargo gliders, skydiving carriers and long-distance electric aircraft are applications of the same tug idea, not reasons to drop sport-gliding safety rules.
 
 ## Canonical RC demonstrator (do not invent replacements)
@@ -60,7 +60,7 @@ The first commercial product is the drone-towed FPV glider sold to people who al
 
 - One idea per file. `md/README.md` is an index and the arc, not a paste of the children.
 - Keep the numbered order: `01-core-vision` → `15-fpv-glider-venue`.
-- The idea tree may group those notes under the arc. Do not nest them into a second folder taxonomy.
+- Put each note in the `md/` folder that matches its place in the arc. Do not invent a second taxonomy.
 - Prefer editing an existing note over adding a parallel file.
 - New files must be linked from `md/README.md` and from the tree in the root README.
 - End notes with a **Next** (or **Back**) link so the tree stays walkable.

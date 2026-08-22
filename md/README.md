@@ -2,9 +2,9 @@
 
 This is the plain-language map of the Tow-Glide concept. Start with the core vision, then follow the numbered notes to see how the first RC glider relates to the longer-term research programme.
 
-The notes stay numbered `01`–`15` in this folder. The tree groups that walk so the arc is visible: principle, then launch, applications and people, then the long-distance electric case, then the RC demonstrator, then scale.
+The numbered notes live in folders that match this tree: principle, then launch, applications and people, then the long-distance electric case, then the RC demonstrator, then scale.
 
-In this documentation, a **tug** is the reusable powered aircraft that supplies take-off and climb energy. A **towed aircraft** is the glider or other aircraft that releases and continues its own flight. For [long-distance electric aircraft](08-electric-long-distance-aircraft.md), that split also lets the tug keep climb-sized propellers and motors while the towed aircraft keeps a cruise-sized powerplant.
+In this documentation, a **tug** is the reusable powered aircraft that supplies take-off and climb energy. A **towed aircraft** is the glider or other aircraft that releases and continues its own flight. For [long-distance electric aircraft](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md), that split also lets the tug keep climb-sized propellers and motors while the towed aircraft keeps a cruise-sized powerplant.
 
 ```
 tow-glide
@@ -87,18 +87,18 @@ tow-glide
 
 | Group | # | Document |
 | --- | --- | --- |
-| Principle | 1 | [Core vision](01-core-vision.md) |
-|  | 2 | [Technology principle](02-technology-principle.md) |
-| Launch, applications and people | 3 | [Launch technologies](03-launch-technologies.md) |
-|  | 4 | [Application family](04-application-family.md) |
-|  | 5 | [Public aerospace-sports centre](05-public-aerospace-sports-centre.md) |
-|  | 6 | [Participant pathway](06-participant-pathway.md) |
-|  | 7 | [Safety architecture](07-safety-architecture.md) |
-| Electric long-distance aircraft | 8 | [Electric long-distance aircraft](08-electric-long-distance-aircraft.md) |
-| RC demonstrator | 9 | [RC technology demonstrator](09-rc-technology-demonstrator.md) |
-|  | 10 | [RC prototype development](10-rc-prototype-development.md) |
-|  | 11 | [RC prototype economics](11-rc-prototype-economics.md) |
-| Scale | 12 | [Technology development ladder](12-technology-development-ladder.md) |
-|  | 13 | [Commercial pathways](13-commercial-pathways.md) |
-|  | 14 | [Long-term platform vision](14-long-term-platform-vision.md) |
-|  | 15 | [FPV glider venue](15-fpv-glider-venue.md) |
+| Principle | 1 | [Core vision](01-principle/01-core-vision.md) |
+|  | 2 | [Technology principle](01-principle/02-technology-principle.md) |
+| Launch, applications and people | 3 | [Launch technologies](02-launch-applications-people/03-launch-technologies.md) |
+|  | 4 | [Application family](02-launch-applications-people/04-application-family.md) |
+|  | 5 | [Public aerospace-sports centre](02-launch-applications-people/05-public-aerospace-sports-centre.md) |
+|  | 6 | [Participant pathway](02-launch-applications-people/06-participant-pathway.md) |
+|  | 7 | [Safety architecture](02-launch-applications-people/07-safety-architecture.md) |
+| Electric long-distance aircraft | 8 | [Electric long-distance aircraft](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md) |
+| RC demonstrator | 9 | [RC technology demonstrator](04-rc-demonstrator/09-rc-technology-demonstrator.md) |
+|  | 10 | [RC prototype development](04-rc-demonstrator/10-rc-prototype-development.md) |
+|  | 11 | [RC prototype economics](04-rc-demonstrator/11-rc-prototype-economics.md) |
+| Scale | 12 | [Technology development ladder](05-scale/12-technology-development-ladder.md) |
+|  | 13 | [Commercial pathways](05-scale/13-commercial-pathways.md) |
+|  | 14 | [Long-term platform vision](05-scale/14-long-term-platform-vision.md) |
+|  | 15 | [FPV glider venue](05-scale/15-fpv-glider-venue.md) |

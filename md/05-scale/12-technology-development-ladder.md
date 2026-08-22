@@ -41,9 +41,9 @@ Potential occupied autonomous aerotow
 
 ## Mapping to other sections
 
-- Rungs 1–5 live in [9](09-rc-technology-demonstrator.md) and [10](10-rc-prototype-development.md)
-- Rungs 6–10 live in [3. Launch technologies](03-launch-technologies.md)
-- Occupied autonomous aerotow still respects [7. Safety architecture](07-safety-architecture.md): the glider pilot retains control and an independent mechanical release
+- Rungs 1–5 live in [9](../04-rc-demonstrator/09-rc-technology-demonstrator.md) and [10](../04-rc-demonstrator/10-rc-prototype-development.md)
+- Rungs 6–10 live in [3. Launch technologies](../02-launch-applications-people/03-launch-technologies.md)
+- Occupied autonomous aerotow still respects [7. Safety architecture](../02-launch-applications-people/07-safety-architecture.md): the glider pilot retains control and an independent mechanical release
 
 ## Next
 
