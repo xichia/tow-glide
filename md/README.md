@@ -4,7 +4,7 @@ This is the plain-language map of the Tow-Glide concept. The same tree is on the
 
 The numbered notes live in five folders that match this tree: `01-principle`, `02-launch-applications-people`, `03-electric-long-distance-aircraft`, `04-rc-demonstrator`, `05-scale`.
 
-In this documentation, a **tug** is the reusable powered aircraft that supplies take-off and climb energy. A **towed aircraft** is the glider or other aircraft that releases and continues its own flight. For [long-distance electric aircraft](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md), that split also lets the tug keep climb-sized propellers and motors while the towed aircraft keeps a cruise-sized powerplant.
+In this documentation, a **tug** is the reusable powered aircraft that supplies take-off and climb energy. A **towed aircraft** is the glider or other aircraft that releases and continues its own flight. For [long-distance electric aircraft](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/README.md), that split also lets the tug keep climb-sized propellers and motors while the towed aircraft keeps a cruise-sized powerplant.
 
 ```
 tow-glide
@@ -28,21 +28,21 @@ tow-glide
 │
 ├── 02 Launch, applications and people
 │   ├── 3. Launch methods
-│   │   ├── Electric winch
-│   │   ├── Piloted aerotow
-│   │   ├── Electric piloted tug
-│   │   └── Autonomous electric tug
+│   │   ├── 3A. Electric winch
+│   │   ├── 3B. Piloted aerotow
+│   │   ├── 3C. Electric piloted tug
+│   │   └── 3D. Autonomous electric tug
 │   ├── 4. Application family
-│   │   ├── A. Sport gliding
-│   │   ├── B. Cargo / delivery gliders
-│   │   ├── C. Skydiving — long-term concept
-│   │   ├── D. Experimental / research
-│   │   └── E. Long-distance electric aircraft
+│   │   ├── 4A. Sport gliding
+│   │   ├── 4B. Cargo / delivery gliders
+│   │   ├── 4C. Skydiving — long-term concept
+│   │   ├── 4D. Experimental / research
+│   │   └── 4E. Long-distance electric aircraft
 │   ├── 5. Public aerospace-sports centre
-│   │   ├── Fly
-│   │   ├── Learn
-│   │   ├── Build
-│   │   └── Develop
+│   │   ├── 5A. Fly
+│   │   ├── 5B. Learn
+│   │   ├── 5C. Build
+│   │   └── 5D. Develop
 │   ├── 6. Participant pathway
 │   │   └── Public → intro → dual → solo → certificate → soaring → advanced
 │   └── 7. Safety architecture
@@ -53,17 +53,22 @@ tow-glide
 │       ├── Problem: climb batteries become dead mass in cruise
 │       ├── Problem: climb and cruise want different propellers and motors
 │       ├── Tow climb, then cruise on own propulsion
-│       ├── Concept A — Detachable launch battery
-│       ├── Concept B — Towed battery
-│       └── Concept C — Flying battery / range extender
+│       ├── 8A. Detachable launch battery
+│       ├── 8B. Towed battery
+│       └── 8C. Flying battery / range extender
 │
 ├── 04 RC demonstrator
 │   ├── 9. RC technology demonstrator
-│   │   ├── Purpose
-│   │   ├── Tug
-│   │   └── Towed glider
+│   │   ├── 9A. Tug
+│   │   └── 9B. Towed glider
 │   ├── 10. RC prototype development
-│   │   └── Stages 1–7: hand launch → autonomous recovery and soaring research
+│   │   ├── 10-1. Hand-launched passive glider
+│   │   ├── 10-2. RC-controlled glider
+│   │   ├── 10-3. FPV glider
+│   │   ├── 10-4. Low-energy tow testing
+│   │   ├── 10-5. Remote release testing
+│   │   ├── 10-6. Full tow → release → FPV landing
+│   │   └── 10-7. Autonomy research payload
 │   └── 11. RC prototype economics
 │       └── Prototype BOM ~A$200–300 (not the sticker)
 │
@@ -71,9 +76,8 @@ tow-glide
     ├── 12. Technology development ladder
     │   └── RC foam → occupied autonomous aerotow
     ├── 13. Commercial pathways
-    │   ├── First product: drone-towed FPV glider for existing drone owners
-    │   ├── Lead SKU: PNP-FPV, A$379 inc GST (working target)
-    │   └── Clubs, centres, STEM, UAV, cargo, long-distance aircraft
+    │   ├── 13A. First product: drone-towed FPV glider
+    │   └── 13B. Other pathways
     ├── 14. Long-term platform vision
     │   └── Reusable electric aerial infrastructure
     └── 15. FPV glider venue
@@ -90,16 +94,36 @@ tow-glide
 | --- | --- | --- |
 | 01 Principle | 1 | [Core vision](01-principle/01-core-vision.md) |
 |  | 2 | [Technology principle](01-principle/02-technology-principle.md) |
-| 02 Launch, applications and people | 3 | [Launch technologies](02-launch-applications-people/03-launch-technologies.md) |
-|  | 4 | [Application family](02-launch-applications-people/04-application-family.md) |
-|  | 5 | [Public aerospace-sports centre](02-launch-applications-people/05-public-aerospace-sports-centre.md) |
+| 02 Launch, applications and people | 3 | [Launch technologies](02-launch-applications-people/03-launch-technologies/README.md) |
+|  | 3A | [Electric winch](02-launch-applications-people/03-launch-technologies/a-electric-winch.md) |
+|  | 3B | [Piloted aerotow](02-launch-applications-people/03-launch-technologies/b-piloted-aerotow.md) |
+|  | 3C | [Electric piloted tug](02-launch-applications-people/03-launch-technologies/c-electric-piloted-tug.md) |
+|  | 3D | [Autonomous electric tug](02-launch-applications-people/03-launch-technologies/d-autonomous-electric-tug.md) |
+|  | 4 | [Application family](02-launch-applications-people/04-application-family/README.md) |
+|  | 4A | [Sport gliding](02-launch-applications-people/04-application-family/a-sport-gliding.md) |
+|  | 4B | [Cargo / delivery gliders](02-launch-applications-people/04-application-family/b-cargo-delivery-gliders.md) |
+|  | 4C | [Skydiving](02-launch-applications-people/04-application-family/c-skydiving.md) |
+|  | 4D | [Experimental / research](02-launch-applications-people/04-application-family/d-experimental-research.md) |
+|  | 4E | [Long-distance electric aircraft](02-launch-applications-people/04-application-family/e-long-distance-electric-aircraft.md) |
+|  | 5 | [Public aerospace-sports centre](02-launch-applications-people/05-public-aerospace-sports-centre/README.md) |
+|  | 5A | [Fly](02-launch-applications-people/05-public-aerospace-sports-centre/a-fly.md) |
+|  | 5B | [Learn](02-launch-applications-people/05-public-aerospace-sports-centre/b-learn.md) |
+|  | 5C | [Build](02-launch-applications-people/05-public-aerospace-sports-centre/c-build.md) |
+|  | 5D | [Develop](02-launch-applications-people/05-public-aerospace-sports-centre/d-develop.md) |
 |  | 6 | [Participant pathway](02-launch-applications-people/06-participant-pathway.md) |
 |  | 7 | [Safety architecture](02-launch-applications-people/07-safety-architecture.md) |
-| 03 Electric long-distance aircraft | 8 | [Electric long-distance aircraft](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md) |
-| 04 RC demonstrator | 9 | [RC technology demonstrator](04-rc-demonstrator/09-rc-technology-demonstrator.md) |
-|  | 10 | [RC prototype development](04-rc-demonstrator/10-rc-prototype-development.md) |
+| 03 Electric long-distance aircraft | 8 | [Electric long-distance aircraft](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/README.md) |
+|  | 8A | [Detachable launch battery](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/a-detachable-launch-battery.md) |
+|  | 8B | [Towed battery](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/b-towed-battery.md) |
+|  | 8C | [Flying battery / range extender](03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/c-flying-battery-range-extender.md) |
+| 04 RC demonstrator | 9 | [RC technology demonstrator](04-rc-demonstrator/09-rc-technology-demonstrator/README.md) |
+|  | 9A | [Tug](04-rc-demonstrator/09-rc-technology-demonstrator/a-tug.md) |
+|  | 9B | [Towed glider](04-rc-demonstrator/09-rc-technology-demonstrator/b-towed-glider.md) |
+|  | 10 | [RC prototype development](04-rc-demonstrator/10-rc-prototype-development/README.md) |
 |  | 11 | [RC prototype economics](04-rc-demonstrator/11-rc-prototype-economics.md) |
 | 05 Scale | 12 | [Technology development ladder](05-scale/12-technology-development-ladder.md) |
-|  | 13 | [Commercial pathways](05-scale/13-commercial-pathways.md) |
+|  | 13 | [Commercial pathways](05-scale/13-commercial-pathways/README.md) |
+|  | 13A | [First product](05-scale/13-commercial-pathways/a-first-product-fpv-glider.md) |
+|  | 13B | [Other pathways](05-scale/13-commercial-pathways/b-other-pathways.md) |
 |  | 14 | [Long-term platform vision](05-scale/14-long-term-platform-vision.md) |
 |  | 15 | [FPV glider venue](05-scale/15-fpv-glider-venue.md) |

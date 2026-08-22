@@ -26,14 +26,14 @@ That range is a design constraint. If the glider costs more than this, simplify 
 This is the **prototype bill of materials**, not the retail price. A product built from one-off hobby parts at this cost will have a higher street price.
 
 - Lets a public centre or STEM programme build several rather than one precious prototype
-- Makes learning from crashes compatible with [development stages 1–6](10-rc-prototype-development.md)
+- Makes learning from crashes compatible with [development stages 1–6](10-rc-prototype-development/README.md)
 - Keeps the first proof of the [technology principle](../01-principle/02-technology-principle.md) within a club or workshop budget
 
 The tug—a conventional multirotor with excess thrust—is budgeted separately. The customer, club or student is assumed to already own it.
 
-Recommended product versions are in [13. Commercial pathways](../05-scale/13-commercial-pathways.md). A$200–300 is not the price on the box.
+Recommended product versions are in [13. Commercial pathways](../05-scale/13-commercial-pathways/README.md). A$200–300 is not the price on the box.
 
 ## Next
 
 - [12. Technology development ladder](../05-scale/12-technology-development-ladder.md)
-- [13. Commercial pathways](../05-scale/13-commercial-pathways.md)
+- [13. Commercial pathways](../05-scale/13-commercial-pathways/README.md)

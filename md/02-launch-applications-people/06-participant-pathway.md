@@ -37,7 +37,7 @@ Advanced aerospace participation
 
 The pathway uses existing training and safety standards. Lower costs and new launch technology do not create a shortcut around competence.
 
-See [7. Safety architecture](07-safety-architecture.md) and [5. Public aerospace-sports centre](05-public-aerospace-sports-centre.md).
+See [7. Safety architecture](07-safety-architecture.md) and [5. Public aerospace-sports centre](05-public-aerospace-sports-centre/README.md).
 
 ## Next
 

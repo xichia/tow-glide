@@ -14,4 +14,4 @@ Print set: [tow-glide-promotional-blueprints.pdf](tow-glide-promotional-blueprin
 
 Rebuild from [`src/`](src/) with `python3 src/render.py` (needs Google Chrome on macOS).
 
-The 780 mm fuselage length and 280 mm tail span are drawing proportions, not locked specifications. The current demonstrator specification lives in [`md/04-rc-demonstrator/09-rc-technology-demonstrator.md`](../../md/04-rc-demonstrator/09-rc-technology-demonstrator.md).
+The 780 mm fuselage length and 280 mm tail span are drawing proportions, not locked specifications. The current demonstrator specification lives in [`md/04-rc-demonstrator/09-rc-technology-demonstrator/b-towed-glider.md`](../../md/04-rc-demonstrator/09-rc-technology-demonstrator/b-towed-glider.md).

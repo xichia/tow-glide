@@ -37,5 +37,5 @@ The same principle applies at every scale: RC foam aircraft, unmanned demonstrat
 
 ## Next
 
-- [3. Launch technologies](../02-launch-applications-people/03-launch-technologies.md) — winch through autonomous tug
-- [8. Electric long-distance aircraft](../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md) — same principle applied to cruise batteries, motors and propellers
+- [3. Launch technologies](../02-launch-applications-people/03-launch-technologies/README.md) — winch through autonomous tug
+- [8. Electric long-distance aircraft](../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/README.md) — same principle applied to cruise batteries, motors and propellers

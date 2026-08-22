@@ -24,4 +24,4 @@ Accessibility must not come at the expense of competence. Training standards, an
 ## Next
 
 - [2. Technology principle](02-technology-principle.md) — separate propulsion from payload
-- [5. Public aerospace-sports centre](../02-launch-applications-people/05-public-aerospace-sports-centre.md) — how the public meets the system
+- [5. Public aerospace-sports centre](../02-launch-applications-people/05-public-aerospace-sports-centre/README.md) — how the public meets the system
