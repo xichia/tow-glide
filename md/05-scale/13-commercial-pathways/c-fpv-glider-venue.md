@@ -1,14 +1,14 @@
 # 13C. FPV glider venue
 
-A small business that keeps a fleet of the same motorless first-person-view (FPV) gliders at a park, shed or warehouse and charges an hourly rate for public use. Visitors do not need to own a drone or a glider.
+A site with a shared fleet of the same motorless first-person-view (FPV) gliders at a park, shed or warehouse, hired by the hour. Visitors do not need to own a drone or a glider.
 
 This is a [commercial pathway](README.md): a later use of the [RC airframe](../../04-rc-demonstrator/09-rc-technology-demonstrator/README.md) and the [first product](a-first-product-fpv-glider.md). It is not a miniature of the [public aerospace-sports centre](../../02-launch-applications-people/05-public-aerospace-sports-centre/README.md), and it is not the [long-term platform](../14-long-term-platform-vision.md).
 
 ## What the site looks like
 
 - A shed or similar store near a park, or a warehouse used as the flying volume
-- A working fleet of ~20–50 of the ~1.2 m foam gliders
-- Shared radios, goggles, batteries and launch gear owned by the operator
+- A sketch fleet of ~20–50 of the ~1.2 m foam gliders
+- Shared radios, site-owned goggles, batteries and launch gear (goggles are not part of the PNP-FPV box)
 - Staff for briefing, launch, retrieve, repair and, if remote flying is offered, a local abort
 
 The ~20–50 range is a sketch of a small-site fleet, not a requirement.
@@ -21,13 +21,13 @@ The first commercial product is still the [PNP-FPV glider sold to drone owners](
 
 ## Launch without putting a motor on the glider
 
-The tug is optional here. The same principle as [section 2](../../01-principle/02-technology-principle.md) still holds: climb energy is not stored on the glider. At a small site that energy can sit in a structure instead of an aircraft.
+The tug is optional here. The same principle as [2. Technology principle](../../01-principle/02-technology-principle.md) still holds: climb energy is not stored on the glider. At a small site that energy can sit in a structure instead of an aircraft.
 
 | Method | What it is | Notes |
 | --- | --- | --- |
-| High-line, pole or shed-side wire | A line takes the glider up a structure; the glider releases and flies | The distinctive method for a shed or warehouse. A cousin of a high-start, not a tug. |
-| Electric winch | Ground-based launch as in [section 3](../../02-launch-applications-people/03-launch-technologies/README.md) | Useful at a park with run-out. |
-| Drone tug | A site-owned or visitor-owned multirotor | Optional. Same aerotow as the first product. |
+| High-line, pole or shed-side wire | A line takes the glider up a structure; the glider releases and flies | The distinctive method for a shed or warehouse. A cousin of an RC bungee high-start, not a tug. |
+| Electric winch | Ground-based launch as in [3. Launch technologies](../../02-launch-applications-people/03-launch-technologies/README.md) | Useful at a park with run-out. |
+| Tug (site or visitor multirotor) | A site-owned or visitor-owned multirotor | Optional. Same aerotow as the first product. |
 | Hand launch | No infrastructure | Short flights for briefing and landing practice, not a full course. |
 
 If the glider is attached to a line, it still needs an independent mechanical release. That release must not depend on a winch controller, a tug radio command, or a working data link. See [7. Safety architecture](../../02-launch-applications-people/07-safety-architecture.md).
@@ -69,7 +69,7 @@ Races, if they happen, are energy-management events: equal launch, same airframe
 
 The same physical gliders can be flown by someone who is not at the site. They log in, take a booked slot, see the onboard camera, and fly. The aircraft, the high-line, the fans and the retrieve stay where they are.
 
-This is not a simulator, and it is not a change to the [canonical glider](../../04-rc-demonstrator/09-rc-technology-demonstrator/README.md). The airframe still uses a local radio and an independent analog video link. The site adds a ground station that forwards sticks and picture over the internet. If the home link dies, the local radio and a named failsafe still have to fly or end the flight. The internet is not the control link.
+This is not a simulator, and it is not a change to the [canonical glider](../../04-rc-demonstrator/09-rc-technology-demonstrator/b-towed-glider.md). The airframe still uses a local radio and an independent analog video link. The site adds a ground station that forwards sticks and picture over the internet. If the home link dies, the local radio and a pre-set local failsafe (land or abort) still have to fly or end the flight. The internet is not the control link.
 
 A remote slot still needs a person at the shed: launch, retrieve, keep people out of the flying volume, and abort if the picture or the sticks stop making sense. Logging in from home does not remove staff.
 
@@ -85,7 +85,7 @@ A warehouse with a closed flying volume is a more contained place to try this th
 | --- | --- | --- |
 | Aircraft | Occupied gliders, plus RC as a workshop | The RC FPV glider only |
 | Launch | Winch and tug operations | High-line first; tug optional |
-| Outcome | Fly, learn, build, develop; certificate pathway | Hourly FPV time; possible courses, races and remote slots |
+| Outcome | Fly, learn, build, develop; Glider Pilot Certificate pathway | Hourly FPV time; possible courses, races and remote slots |
 | Visitor | Member of the public on a flying pathway | Member of the public who need not own a drone, and need not be on site |
 
 The venue does not replace the centre, and it is not a shortcut onto the [Glider Pilot Certificate pathway](../../02-launch-applications-people/06-participant-pathway.md).
@@ -106,13 +106,10 @@ Foam and no motor keep crashes cheaper. They do not make crashes harmless.
 
 ## Sequencing
 
-Do not start the company here. The airframe, release and FPV practice come from [sections 9–11](../../04-rc-demonstrator/09-rc-technology-demonstrator/README.md) and the first product in [section 13A](a-first-product-fpv-glider.md). A venue is a way to use many of those gliders once they exist. Remote login is a later layer on that venue, after an on-site circuit is routine.
+Do not start the company here. The airframe, release and FPV practice come from [9. RC technology demonstrator](../../04-rc-demonstrator/09-rc-technology-demonstrator/README.md) through [11. RC prototype economics](../../04-rc-demonstrator/11-rc-prototype-economics.md) and the first product in [13A. First product](a-first-product-fpv-glider.md). A venue is a way to use many of those gliders once they exist. Remote login is a later layer on that venue, after an on-site circuit is routine.
 
 ## Next
 
 - [13. Commercial pathways](README.md)
 - [13A. First product](a-first-product-fpv-glider.md)
 - [14. Long-term platform vision](../14-long-term-platform-vision.md)
-- [3. Launch technologies](../../02-launch-applications-people/03-launch-technologies/README.md)
-- [5. Public aerospace-sports centre](../../02-launch-applications-people/05-public-aerospace-sports-centre/README.md)
-- [Idea tree](../../README.md)

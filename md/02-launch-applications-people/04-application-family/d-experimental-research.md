@@ -1,12 +1,12 @@
 # 4D. Experimental / research
 
 - RC gliders
-- UAV towing
+- Unmanned aerial vehicle (UAV) as tug or as towed aircraft
 - Autonomous soaring
 - Flight-control research
-- University / STEM programs
+- University / STEM programmes
 
-This is the most affordable way to advance the wider programme. RC and university aircraft can provide tow-dynamics data long before anyone occupies a tug.
+These are examples of one research application, not five products. RC and university aircraft are a lower-cost way to get tow-dynamics data long before occupied towed flight.
 
 ## Next
 

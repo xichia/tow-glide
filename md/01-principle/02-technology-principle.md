@@ -7,7 +7,7 @@ The key idea is simple: do not put take-off and climb energy on every aircraft w
 ```
 Powered reusable tug
         ↓
-Supplies takeoff / climb energy
+Supplies take-off / climb energy
         ↓
 Towed aircraft reaches altitude
         ↓
@@ -27,13 +27,13 @@ Tug returns and is reused
 
 ## Consequences
 
-- The tug is the shared, reusable asset. It can be electric and flown many times a day.
+- The tug is the shared, reusable asset. It can be electric and reused across many launches.
 - The towed aircraft can be simpler, quieter and cheaper to own.
 - Each side can keep the propulsion it actually flies: the tug can be sized for a short high-power climb; the towed aircraft can be sized for cruise, or have no motor.
-- Safety functions can be separated: the glider has an independent mechanical release; the tug can abort; the glider can continue or land.
+- Safety functions can be separated: the towed aircraft has an independent mechanical release; the tug can abort; the towed aircraft can continue or land.
 - One tug family could support sport gliders, cargo gliders, long-distance electric aircraft and research aircraft.
 
-The same principle applies at every scale: RC foam aircraft, unmanned demonstrators, a piloted electric tug and, only much later, research into occupied autonomous aerotow.
+The same principle applies at every scale: radio-controlled (RC) foam aircraft, unmanned demonstrators, a piloted electric tug and, only much later, research into occupied autonomous aerotow.
 
 ## Next
 

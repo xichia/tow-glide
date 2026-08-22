@@ -1,10 +1,10 @@
 # 3A. Electric winch
 
 - Ground-based launch
-- Low operating cost
+- Typically cheaper to run than a fuelled tug
 - Useful for initial training
 
-The starting point. An electric winch teaches launch discipline, cable awareness and circuit flying without a tug in the air. It remains useful after aerotow begins.
+The starting launch method. An electric winch teaches launch discipline, cable awareness and circuit flying without a tug in the air. It remains useful after [piloted aerotow](b-piloted-aerotow.md) begins.
 
 ## Next
 

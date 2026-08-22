@@ -6,7 +6,7 @@
 - Avionics
 - Autonomous systems
 
-This is hands-on workshop time. The RC demonstrator in [section 9](../../04-rc-demonstrator/09-rc-technology-demonstrator/README.md) can be a public build project, not just an internal prototype.
+This is hands-on workshop time. The RC demonstrator in [9. RC technology demonstrator](../../04-rc-demonstrator/09-rc-technology-demonstrator/README.md) can be a public build project, not just an internal prototype.
 
 ## Next
 

@@ -6,7 +6,7 @@
 - Soaring
 - Competitions
 
-This is the flying side of the centre. Winch and tug operations support these activities rather than being the main attraction.
+This is the flying side of the centre. Visitors come to fly; winch and tug are how launches happen, not a separate spectator show.
 
 ## Next
 

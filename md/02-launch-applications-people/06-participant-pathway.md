@@ -25,7 +25,7 @@ Advanced aerospace participation
 | Step | Purpose |
 |------|---------|
 | Member of public | No aviation background is required. |
-| Introductory flight | Shows that this is real flying, not a simulator. |
+| Introductory flight | Shows the aircraft and the site, not a simulator session. |
 | Dual instruction | Practises control, lookout, launch and landing with an instructor. |
 | Supervised training | Builds experience with circuits, winch and/or aerotow, and emergency scenarios. |
 | First solo | A competence gate, not a marketing event. |

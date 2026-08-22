@@ -1,7 +1,7 @@
 # 8A. Detachable launch battery
 
 - High-power launch pack
-- Takeoff / climb
+- Take-off / climb
 - Controlled separation
 - Recover battery module
 

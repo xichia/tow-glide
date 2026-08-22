@@ -1,6 +1,6 @@
 # Tow-Glide idea tree
 
-This is the plain-language map of the Tow-Glide concept. The same tree is on the [repository README](../README.md). Start with the core vision, then follow the numbered notes to see how the first RC glider relates to the longer-term research programme.
+This is the plain-language map of the Tow-Glide concept. The same tree is on the [repository README](../README.md). Start with the core vision, then follow the numbered notes to see how the first radio-controlled (RC) glider relates to the longer-term research programme.
 
 The numbered notes live in five folders that match this tree: `01-principle`, `02-launch-applications-people`, `03-electric-long-distance-aircraft`, `04-rc-demonstrator`, `05-scale`.
 
@@ -20,14 +20,14 @@ tow-glide
 │   └── 2. Technology principle
 │       └── Separate propulsion from payload aircraft
 │           ├── Powered reusable tug
-│           ├── Supplies takeoff/climb energy
+│           ├── Supplies take-off/climb energy
 │           ├── Towed aircraft reaches altitude
 │           ├── Release
 │           ├── Towed aircraft continues independently
 │           └── Tug returns and is reused
 │
 ├── 02 Launch, applications and people
-│   ├── 3. Launch methods
+│   ├── 3. Launch technologies
 │   │   ├── 3A. Electric winch
 │   │   ├── 3B. Piloted aerotow
 │   │   ├── 3C. Electric piloted tug
@@ -44,7 +44,7 @@ tow-glide
 │   │   ├── 5C. Build
 │   │   └── 5D. Develop
 │   ├── 6. Participant pathway
-│   │   └── Public → intro → dual → solo → certificate → soaring → advanced
+│   │   └── Public → intro → dual → supervised → solo → certificate → soaring → advanced
 │   └── 7. Safety architecture
 │       └── Pilot control, independent release, defined corridors, redundancy, progressive testing
 │
@@ -102,7 +102,7 @@ tow-glide
 |  | 4 | [Application family](02-launch-applications-people/04-application-family/README.md) |
 |  | 4A | [Sport gliding](02-launch-applications-people/04-application-family/a-sport-gliding.md) |
 |  | 4B | [Cargo / delivery gliders](02-launch-applications-people/04-application-family/b-cargo-delivery-gliders.md) |
-|  | 4C | [Skydiving](02-launch-applications-people/04-application-family/c-skydiving.md) |
+|  | 4C | [Skydiving — long-term concept](02-launch-applications-people/04-application-family/c-skydiving.md) |
 |  | 4D | [Experimental / research](02-launch-applications-people/04-application-family/d-experimental-research.md) |
 |  | 4E | [Long-distance electric aircraft](02-launch-applications-people/04-application-family/e-long-distance-electric-aircraft.md) |
 |  | 5 | [Public aerospace-sports centre](02-launch-applications-people/05-public-aerospace-sports-centre/README.md) |
@@ -120,6 +120,13 @@ tow-glide
 |  | 9A | [Tug](04-rc-demonstrator/09-rc-technology-demonstrator/a-tug.md) |
 |  | 9B | [Towed glider](04-rc-demonstrator/09-rc-technology-demonstrator/b-towed-glider.md) |
 |  | 10 | [RC prototype development](04-rc-demonstrator/10-rc-prototype-development/README.md) |
+|  | 10-1 | [Hand-launched passive glider](04-rc-demonstrator/10-rc-prototype-development/stage-1-hand-launched-passive-glider.md) |
+|  | 10-2 | [RC-controlled glider](04-rc-demonstrator/10-rc-prototype-development/stage-2-rc-controlled-glider.md) |
+|  | 10-3 | [FPV glider](04-rc-demonstrator/10-rc-prototype-development/stage-3-fpv-glider.md) |
+|  | 10-4 | [Low-energy tow testing](04-rc-demonstrator/10-rc-prototype-development/stage-4-low-energy-tow-testing.md) |
+|  | 10-5 | [Remote release testing](04-rc-demonstrator/10-rc-prototype-development/stage-5-remote-release-testing.md) |
+|  | 10-6 | [Full tow → release → FPV landing](04-rc-demonstrator/10-rc-prototype-development/stage-6-full-tow-release-fpv-landing.md) |
+|  | 10-7 | [Autonomy research payload](04-rc-demonstrator/10-rc-prototype-development/stage-7-autonomy-research-payload.md) |
 |  | 11 | [RC prototype economics](04-rc-demonstrator/11-rc-prototype-economics.md) |
 | 05 Scale | 12 | [Technology development ladder](05-scale/12-technology-development-ladder.md) |
 |  | 13 | [Commercial pathways](05-scale/13-commercial-pathways/README.md) |

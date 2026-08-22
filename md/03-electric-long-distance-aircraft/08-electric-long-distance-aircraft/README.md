@@ -1,6 +1,6 @@
 # 8. Electric long-distance aircraft
 
-The same principle—do not put climb energy, or climb-sized propulsion, on every aircraft for the whole flight—applied to touring and other long-distance electric aircraft rather than gliders.
+Do not put climb energy, or climb-sized propulsion, on every aircraft for the whole flight. That is the same principle as [2. Technology principle](../../01-principle/02-technology-principle.md), applied here to touring and other long-distance electric aircraft rather than gliders.
 
 This is a major later use of the tug, not a near-term product. It does not replace the unpowered sport glider, and it does not skip the [development ladder](../../05-scale/12-technology-development-ladder.md).
 
@@ -37,7 +37,7 @@ propulsion (or none, if it is a glider)
 Tug returns and is reused
 ```
 
-The tug can be designed for a hard, short climb and then reused. The towed aircraft can keep only a cruise powerplant — or no powerplant, which is the glider case already in [section 4](../../02-launch-applications-people/04-application-family/README.md).
+The tug can be designed for a hard, short climb and then reused. The towed aircraft can keep only a cruise powerplant — or no powerplant, which is the glider case already in [4. Application family](../../02-launch-applications-people/04-application-family/README.md).
 
 The touring aircraft still has motors and propellers, but they are not the ones that did the climb. After release it flies on a pack and a powerplant matched to cruise. The climb hardware never boarded.
 
@@ -68,5 +68,4 @@ These are research tracks, not near-term club operations. They raise the same sa
 
 - [8A. Detachable launch battery](a-detachable-launch-battery.md)
 - [9. RC technology demonstrator](../../04-rc-demonstrator/09-rc-technology-demonstrator/README.md)
-- [4. Application family](../../02-launch-applications-people/04-application-family/README.md)
 - [4E. Long-distance electric aircraft](../../02-launch-applications-people/04-application-family/e-long-distance-electric-aircraft.md)

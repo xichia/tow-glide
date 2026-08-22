@@ -17,6 +17,6 @@ A [park or warehouse FPV venue](c-fpv-glider-venue.md) is a later use of that ai
 ## Next
 
 - [13A. First product](a-first-product-fpv-glider.md)
+- [13B. Other pathways](b-other-pathways.md)
 - [13C. FPV glider venue](c-fpv-glider-venue.md)
 - [14. Long-term platform vision](../14-long-term-platform-vision.md)
-- [8. Electric long-distance aircraft](../../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/README.md)

@@ -34,16 +34,16 @@ Potential occupied autonomous aerotow
 | Instrumented aerotow | What are the actual loads, slack events and flight paths? |
 | Autonomous RC aerotow | Can software keep the tow in a corridor and manage release at model-aircraft scale? |
 | Larger unmanned demonstrator | Do the earlier answers still hold with greater mass, inertia and weather exposure? |
-| Electric piloted tug | Can a quiet electric tug meet the established aerotow standard with a pilot aboard the tug? |
+| Electric piloted tug | Can an electric tug be flown to the same club aerotow practice as [3B](../02-launch-applications-people/03-launch-technologies/b-piloted-aerotow.md), with a pilot aboard the tug? |
 | Full-scale autonomous tug research | Can the tug fly itself while a human still flies the glider? |
 | Regulatory demonstration | Can this be presented to a regulator as a defined operation with clear abort paths? |
 | Occupied autonomous aerotow | This is considered only after the rung above is complete. |
 
 ## Mapping to other sections
 
-- Rungs 1–5 live in [9](../04-rc-demonstrator/09-rc-technology-demonstrator/README.md) and [10](../04-rc-demonstrator/10-rc-prototype-development/README.md)
-- Rungs 6–10 live in [3. Launch technologies](../02-launch-applications-people/03-launch-technologies/README.md)
-- Occupied autonomous aerotow still respects [7. Safety architecture](../02-launch-applications-people/07-safety-architecture.md): the glider pilot retains control and an independent mechanical release
+- RC foam is [10-1](../04-rc-demonstrator/10-rc-prototype-development/stage-1-hand-launched-passive-glider.md); drone aerotow is [10-4](../04-rc-demonstrator/10-rc-prototype-development/stage-4-low-energy-tow-testing.md) and [10-5](../04-rc-demonstrator/10-rc-prototype-development/stage-5-remote-release-testing.md); FPV aerotow is [10-6](../04-rc-demonstrator/10-rc-prototype-development/stage-6-full-tow-release-fpv-landing.md); instrumented and autonomous RC are [10-7](../04-rc-demonstrator/10-rc-prototype-development/stage-7-autonomy-research-payload.md)
+- Electric piloted tug and autonomous tug research are [3C. Electric piloted tug](../02-launch-applications-people/03-launch-technologies/c-electric-piloted-tug.md) and [3D. Autonomous electric tug](../02-launch-applications-people/03-launch-technologies/d-autonomous-electric-tug.md)
+- Occupied autonomous aerotow is the last rung; it still respects [7. Safety architecture](../02-launch-applications-people/07-safety-architecture.md): the towed-aircraft pilot retains control and an independent mechanical release
 
 ## Next
 

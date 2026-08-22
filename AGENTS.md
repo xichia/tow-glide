@@ -1,6 +1,6 @@
 # Agent instructions
 
-This is a concept and design repository for **Tow-Glide**: public-access aerospace and autonomous towing. Separate propulsion from the payload aircraft. A reusable electric tug supplies takeoff and climb energy; the towed aircraft releases and continues independently. The tug returns and is reused.
+This is a concept and design repository for **Tow-Glide**: public-access aerospace and autonomous towing. Separate propulsion from the payload aircraft. A reusable electric tug supplies take-off and climb energy; the towed aircraft releases and continues independently. The tug returns and is reused.
 
 It is not an application codebase.
 

@@ -1,6 +1,6 @@
 # 3. Launch technologies
 
-Four launch methods build from simple training infrastructure toward autonomy. Each step should remain useful in its own right; it is not a disposable prototype.
+Four methods build from simple training infrastructure toward autonomy. Each step should remain useful in its own right; it is not a disposable prototype.
 
 | | Method |
 | --- | --- |
@@ -16,14 +16,13 @@ Electric winch  →  Piloted aerotow  →  Electric piloted tug  →  Autonomous
      training         benchmark              data + quiet              reusable service
 ```
 
-See also [12. Technology development ladder](../../05-scale/12-technology-development-ladder.md).
+This is the launch-method sequence, not the scale ladder in [12. Technology development ladder](../../05-scale/12-technology-development-ladder.md).
 
-## Site launch for the RC venue
+## Site launch for the FPV glider venue
 
-The four methods above are the launch progression for the wider programme. A park or warehouse [FPV glider venue](../../05-scale/13-commercial-pathways/c-fpv-glider-venue.md) can also give the motorless glider height from a pole, shed-side wire or other high-line. That is local site infrastructure, not a fifth tug type. The glider still leaves the line on an independent mechanical release.
+The four methods above are the launch progression for the wider programme. A park or warehouse [first-person-view (FPV) glider venue](../../05-scale/13-commercial-pathways/c-fpv-glider-venue.md) can also give the motorless glider height from a pole, shed-side wire or other high-line. That is local site infrastructure, not a fifth launch method. The glider still leaves the line on an independent mechanical release.
 
 ## Next
 
 - [3A. Electric winch](a-electric-winch.md)
 - [4. Application family](../04-application-family/README.md)
-- [13C. FPV glider venue](../../05-scale/13-commercial-pathways/c-fpv-glider-venue.md)

@@ -2,7 +2,7 @@
 
 - Glider pilots
 - Engineers
-- unmanned aerial vehicle (UAV) operators
+- UAV operators
 - Technicians
 - Aerospace professionals
 

@@ -16,7 +16,7 @@ Seven stages, each introducing one new risk. Do not introduce several new risks 
 
 A stage is complete when its new risk is understood, not when one lucky flight succeeds. Any failure is investigated at the current stage.
 
-Next scale: [12. Technology development ladder](../../05-scale/12-technology-development-ladder.md).
+After these stages, scale is earned on the [12. Technology development ladder](../../05-scale/12-technology-development-ladder.md).
 
 ## Next
 

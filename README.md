@@ -32,13 +32,13 @@ tow-glide
 │   │   └── 2. Technology principle
 │   │       └── Separate propulsion from payload aircraft
 │   │           ├── Powered reusable tug
-│   │           ├── Supplies takeoff/climb energy
+│   │           ├── Supplies take-off/climb energy
 │   │           ├── Towed aircraft reaches altitude
 │   │           ├── Release
 │   │           ├── Towed aircraft continues independently
 │   │           └── Tug returns and is reused
 │   ├── 02 Launch, applications and people
-│   │   ├── 3. Launch methods
+│   │   ├── 3. Launch technologies
 │   │   │   ├── 3A. Electric winch
 │   │   │   ├── 3B. Piloted aerotow
 │   │   │   ├── 3C. Electric piloted tug
@@ -55,7 +55,7 @@ tow-glide
 │   │   │   ├── 5C. Build
 │   │   │   └── 5D. Develop
 │   │   ├── 6. Participant pathway
-│   │   │   └── Public → intro → dual → solo → certificate → soaring → advanced
+│   │   │   └── Public → intro → dual → supervised → solo → certificate → soaring → advanced
 │   │   └── 7. Safety architecture
 │   │       └── Pilot control, independent release, defined corridors, redundancy, progressive testing
 │   ├── 03 Electric long-distance aircraft
@@ -111,7 +111,7 @@ tow-glide
 |  | 4 | [Application family](md/02-launch-applications-people/04-application-family/README.md) |
 |  | 4A | [Sport gliding](md/02-launch-applications-people/04-application-family/a-sport-gliding.md) |
 |  | 4B | [Cargo / delivery gliders](md/02-launch-applications-people/04-application-family/b-cargo-delivery-gliders.md) |
-|  | 4C | [Skydiving](md/02-launch-applications-people/04-application-family/c-skydiving.md) |
+|  | 4C | [Skydiving — long-term concept](md/02-launch-applications-people/04-application-family/c-skydiving.md) |
 |  | 4D | [Experimental / research](md/02-launch-applications-people/04-application-family/d-experimental-research.md) |
 |  | 4E | [Long-distance electric aircraft](md/02-launch-applications-people/04-application-family/e-long-distance-electric-aircraft.md) |
 |  | 5 | [Public aerospace-sports centre](md/02-launch-applications-people/05-public-aerospace-sports-centre/README.md) |
@@ -129,6 +129,13 @@ tow-glide
 |  | 9A | [Tug](md/04-rc-demonstrator/09-rc-technology-demonstrator/a-tug.md) |
 |  | 9B | [Towed glider](md/04-rc-demonstrator/09-rc-technology-demonstrator/b-towed-glider.md) |
 |  | 10 | [RC prototype development](md/04-rc-demonstrator/10-rc-prototype-development/README.md) |
+|  | 10-1 | [Hand-launched passive glider](md/04-rc-demonstrator/10-rc-prototype-development/stage-1-hand-launched-passive-glider.md) |
+|  | 10-2 | [RC-controlled glider](md/04-rc-demonstrator/10-rc-prototype-development/stage-2-rc-controlled-glider.md) |
+|  | 10-3 | [FPV glider](md/04-rc-demonstrator/10-rc-prototype-development/stage-3-fpv-glider.md) |
+|  | 10-4 | [Low-energy tow testing](md/04-rc-demonstrator/10-rc-prototype-development/stage-4-low-energy-tow-testing.md) |
+|  | 10-5 | [Remote release testing](md/04-rc-demonstrator/10-rc-prototype-development/stage-5-remote-release-testing.md) |
+|  | 10-6 | [Full tow → release → FPV landing](md/04-rc-demonstrator/10-rc-prototype-development/stage-6-full-tow-release-fpv-landing.md) |
+|  | 10-7 | [Autonomy research payload](md/04-rc-demonstrator/10-rc-prototype-development/stage-7-autonomy-research-payload.md) |
 |  | 11 | [RC prototype economics](md/04-rc-demonstrator/11-rc-prototype-economics.md) |
 | 05 Scale | 12 | [Technology development ladder](md/05-scale/12-technology-development-ladder.md) |
 |  | 13 | [Commercial pathways](md/05-scale/13-commercial-pathways/README.md) |
