@@ -59,7 +59,7 @@ The first commercial product is the drone-towed FPV glider sold to people who al
 ## Writing in `md/`
 
 - One idea per file. `md/README.md` is an index and the arc, not a paste of the children.
-- Keep the numbered order: `01-core-vision` → `15-fpv-glider-venue`.
+- Keep the numbered order: `01-core-vision` → `14-long-term-platform-vision`. The FPV glider venue is commercial pathway 13C, not a peer of the platform vision.
 - Put each note in the `md/` folder that matches its place in the arc. Do not invent a second taxonomy.
 - When nested bullets are distinct ideas (applications, not aims or process steps), give each its own file in a folder named after the parent note.
 - Prefer editing an existing note over adding a parallel file.

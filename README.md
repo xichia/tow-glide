@@ -85,15 +85,15 @@ tow-glide
 │       │   └── RC foam → occupied autonomous aerotow
 │       ├── 13. Commercial pathways
 │       │   ├── 13A. First product: drone-towed FPV glider
-│       │   └── 13B. Other pathways
-│       ├── 14. Long-term platform vision
-│       │   └── Reusable electric aerial infrastructure
-│       └── 15. FPV glider venue
-│           ├── Fleet of motorless FPV gliders at a park, shed or warehouse
-│           ├── Hourly public use; visitors need not own a drone
-│           ├── Site high-line for height; fans as possible air channels
-│           ├── Courses and races on stored launch energy
-│           └── Remote login from home (later; staff stay on site)
+│       │   ├── 13B. Other pathways
+│       │   └── 13C. FPV glider venue
+│       │       ├── Fleet of motorless FPV gliders at a park, shed or warehouse
+│       │       ├── Hourly public use; visitors need not own a drone
+│       │       ├── Site high-line for height; fans as possible air channels
+│       │       ├── Courses and races on stored launch energy
+│       │       └── Remote login from home (later; staff stay on site)
+│       └── 14. Long-term platform vision
+│           └── Reusable electric aerial infrastructure
 └── docs/
     ├── proposals/
     └── blueprints/
@@ -134,8 +134,8 @@ tow-glide
 |  | 13 | [Commercial pathways](md/05-scale/13-commercial-pathways/README.md) |
 |  | 13A | [First product](md/05-scale/13-commercial-pathways/a-first-product-fpv-glider.md) |
 |  | 13B | [Other pathways](md/05-scale/13-commercial-pathways/b-other-pathways.md) |
+|  | 13C | [FPV glider venue](md/05-scale/13-commercial-pathways/c-fpv-glider-venue.md) |
 |  | 14 | [Long-term platform vision](md/05-scale/14-long-term-platform-vision.md) |
-|  | 15 | [FPV glider venue](md/05-scale/15-fpv-glider-venue.md) |
 
 ## Artefacts
 

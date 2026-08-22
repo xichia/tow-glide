@@ -2,7 +2,7 @@
 
 - Gliding clubs
 - Aerospace-sports centres
-- [FPV glider venue](../15-fpv-glider-venue.md) — hourly public use of a motorless fleet
+- [FPV glider venue](c-fpv-glider-venue.md) — hourly public use of a motorless fleet; developed as [13C](c-fpv-glider-venue.md)
 - Training
 - Youth / STEM programs
 - Universities
@@ -30,5 +30,5 @@
 ## Next
 
 - [13. Commercial pathways](README.md)
-- [15. FPV glider venue](../15-fpv-glider-venue.md)
+- [13C. FPV glider venue](c-fpv-glider-venue.md)
 - [8. Electric long-distance aircraft](../../03-electric-long-distance-aircraft/08-electric-long-distance-aircraft/README.md)

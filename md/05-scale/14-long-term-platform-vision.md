@@ -38,6 +38,6 @@ This is the same principle as [section 2](../01-principle/02-technology-principl
 
 ## Next
 
-- [15. FPV glider venue](15-fpv-glider-venue.md) — a nearer public use of the RC glider
+- [13C. FPV glider venue](13-commercial-pathways/c-fpv-glider-venue.md) — a commercial use of the RC glider, not this platform
 - [1. Core vision](../01-principle/01-core-vision.md)
 - [Idea tree](../README.md)
