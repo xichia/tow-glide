@@ -19,7 +19,7 @@ The first product is a foam, motorless first-person-view (FPV) glider for people
 ```
 tow-glide
 │
-├── Principle
+├── 01 Principle
 │   ├── 1. Core vision
 │   │   ├── Make aerospace sports more accessible
 │   │   ├── Reduce dependence on conventional powered-aircraft infrastructure
@@ -36,7 +36,7 @@ tow-glide
 │           ├── Towed aircraft continues independently
 │           └── Tug returns and is reused
 │
-├── Launch, applications and people
+├── 02 Launch, applications and people
 │   ├── 3. Launch methods
 │   │   ├── Electric winch
 │   │   ├── Piloted aerotow
@@ -58,15 +58,16 @@ tow-glide
 │   └── 7. Safety architecture
 │       └── Pilot control, independent release, defined corridors, redundancy, progressive testing
 │
-├── 8. Electric long-distance aircraft
-│   ├── Problem: climb batteries become dead mass in cruise
-│   ├── Problem: climb and cruise want different propellers and motors
-│   ├── Tow climb, then cruise on own propulsion
-│   ├── Concept A — Detachable launch battery
-│   ├── Concept B — Towed battery
-│   └── Concept C — Flying battery / range extender
+├── 03 Electric long-distance aircraft
+│   └── 8. Electric long-distance aircraft
+│       ├── Problem: climb batteries become dead mass in cruise
+│       ├── Problem: climb and cruise want different propellers and motors
+│       ├── Tow climb, then cruise on own propulsion
+│       ├── Concept A — Detachable launch battery
+│       ├── Concept B — Towed battery
+│       └── Concept C — Flying battery / range extender
 │
-├── RC demonstrator
+├── 04 RC demonstrator
 │   ├── 9. RC technology demonstrator
 │   │   ├── Purpose
 │   │   ├── Tug
@@ -76,7 +77,7 @@ tow-glide
 │   └── 11. RC prototype economics
 │       └── Prototype BOM ~A$200–300 (not the sticker)
 │
-└── Scale
+└── 05 Scale
     ├── 12. Technology development ladder
     │   └── RC foam → occupied autonomous aerotow
     ├── 13. Commercial pathways
@@ -95,18 +96,18 @@ tow-glide
 
 | Group | # | Document |
 | --- | --- | --- |
-| Principle | 1 | [Core vision](md/01-principle/01-core-vision.md) |
+| 01 Principle | 1 | [Core vision](md/01-principle/01-core-vision.md) |
 |  | 2 | [Technology principle](md/01-principle/02-technology-principle.md) |
-| Launch, applications and people | 3 | [Launch technologies](md/02-launch-applications-people/03-launch-technologies.md) |
+| 02 Launch, applications and people | 3 | [Launch technologies](md/02-launch-applications-people/03-launch-technologies.md) |
 |  | 4 | [Application family](md/02-launch-applications-people/04-application-family.md) |
 |  | 5 | [Public aerospace-sports centre](md/02-launch-applications-people/05-public-aerospace-sports-centre.md) |
 |  | 6 | [Participant pathway](md/02-launch-applications-people/06-participant-pathway.md) |
 |  | 7 | [Safety architecture](md/02-launch-applications-people/07-safety-architecture.md) |
-| Electric long-distance aircraft | 8 | [Electric long-distance aircraft](md/03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md) |
-| RC demonstrator | 9 | [RC technology demonstrator](md/04-rc-demonstrator/09-rc-technology-demonstrator.md) |
+| 03 Electric long-distance aircraft | 8 | [Electric long-distance aircraft](md/03-electric-long-distance-aircraft/08-electric-long-distance-aircraft.md) |
+| 04 RC demonstrator | 9 | [RC technology demonstrator](md/04-rc-demonstrator/09-rc-technology-demonstrator.md) |
 |  | 10 | [RC prototype development](md/04-rc-demonstrator/10-rc-prototype-development.md) |
 |  | 11 | [RC prototype economics](md/04-rc-demonstrator/11-rc-prototype-economics.md) |
-| Scale | 12 | [Technology development ladder](md/05-scale/12-technology-development-ladder.md) |
+| 05 Scale | 12 | [Technology development ladder](md/05-scale/12-technology-development-ladder.md) |
 |  | 13 | [Commercial pathways](md/05-scale/13-commercial-pathways.md) |
 |  | 14 | [Long-term platform vision](md/05-scale/14-long-term-platform-vision.md) |
 |  | 15 | [FPV glider venue](md/05-scale/15-fpv-glider-venue.md) |
