@@ -112,15 +112,45 @@ tow-glide
 |  | 14 | [Long-term platform vision](md/05-scale/14-long-term-platform-vision.md) |
 |  | 15 | [FPV glider venue](md/05-scale/15-fpv-glider-venue.md) |
 
+## Folder tree
+
+The five `md/` folders are the five branches of the idea tree.
+
+```
+tow-glide
+├── README.md
+├── AGENTS.md
+├── md/
+│   ├── README.md
+│   ├── 01-principle/
+│   │   ├── 01-core-vision.md
+│   │   └── 02-technology-principle.md
+│   ├── 02-launch-applications-people/
+│   │   ├── 03-launch-technologies.md
+│   │   ├── 04-application-family.md
+│   │   ├── 05-public-aerospace-sports-centre.md
+│   │   ├── 06-participant-pathway.md
+│   │   └── 07-safety-architecture.md
+│   ├── 03-electric-long-distance-aircraft/
+│   │   └── 08-electric-long-distance-aircraft.md
+│   ├── 04-rc-demonstrator/
+│   │   ├── 09-rc-technology-demonstrator.md
+│   │   ├── 10-rc-prototype-development.md
+│   │   └── 11-rc-prototype-economics.md
+│   └── 05-scale/
+│       ├── 12-technology-development-ladder.md
+│       ├── 13-commercial-pathways.md
+│       ├── 14-long-term-platform-vision.md
+│       └── 15-fpv-glider-venue.md
+└── docs/
+    ├── README.md
+    ├── proposals/
+    └── blueprints/
+```
+
 ## Artefacts
 
 | File | What it is |
 | --- | --- |
 | [Investment proposal](docs/proposals/tow-glide-foam-glider-investment-proposal.pdf) | Seed memo for the consumer glider. Its figures are an illustrative working model, not a forecast. |
 | [Promotional blueprints](docs/blueprints/tow-glide-promotional-blueprints.pdf) | Five A3 sheets that explain the product. They are not manufacturing drawings. |
-
-| Path | What belongs there |
-| --- | --- |
-| [`md/`](md/README.md) | The written concept, grouped by the idea-tree arc |
-| [`docs/`](docs/README.md) | Supporting files such as drawings and PDFs |
-| [`AGENTS.md`](AGENTS.md) | Working rules for contributors and agents |
