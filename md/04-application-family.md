@@ -1,6 +1,6 @@
 # 4. Application family
 
-One launch architecture can support four kinds of towed aircraft.
+One launch architecture can support five kinds of towed aircraft.
 
 ## A. Sport gliding
 
@@ -41,6 +41,18 @@ This is not a near-term product. It is included so the tug architecture is not d
 
 This is the most affordable way to advance the wider programme. RC and university aircraft can provide tow-dynamics data long before anyone occupies a tug.
 
+## E. Long-distance electric aircraft
+
+- Electric touring and other long-distance aircraft
+- Tug sized for a short, high-power climb
+- Towed aircraft sized for efficient cruise
+- Release
+- Continue under cruise propulsion, or glide
+
+The tug can use large propellers and motors that output high power for a few minutes. The towed aircraft can keep a smaller, cruise-matched powerplant — or none. Climb batteries need not ride along as dead mass.
+
+This is the same tug as applications A–D, not a separate programme. Occupied touring stays on the [research track in section 8](08-electric-long-distance-aircraft.md). It is not a near-term product, and it does not relax the safety rules used for sport gliding.
+
 ## Shared requirement
 
 Every application above assumes:
@@ -50,10 +62,11 @@ Every application above assumes:
 3. The ability for the towed aircraft to continue independently
 4. A recovery plan for both aircraft
 
-A public [FPV glider venue](15-fpv-glider-venue.md) can fly the same RC glider without a tug, using a site high-line instead. That is a commercial use of the RC airframe, not a fifth towed-aircraft type, and it does not change the tug requirement for A–C.
+A public [FPV glider venue](15-fpv-glider-venue.md) can fly the same RC glider without a tug, using a site high-line instead. That is a commercial use of the RC airframe, not a sixth towed-aircraft type, and it does not change the tug requirement for A–E.
 
 ## Next
 
 - [5. Public aerospace-sports centre](05-public-aerospace-sports-centre.md)
+- [8. Electric long-distance aircraft](08-electric-long-distance-aircraft.md)
 - [9. RC technology demonstrator](09-rc-technology-demonstrator.md)
 - [15. FPV glider venue](15-fpv-glider-venue.md)

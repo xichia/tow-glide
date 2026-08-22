@@ -31,4 +31,4 @@ See [10. RC prototype development](10-rc-prototype-development.md) and [12. Tech
 
 ## Next
 
-- [8. Electric touring aircraft research](08-electric-touring-aircraft-research.md)
+- [8. Electric long-distance aircraft](08-electric-long-distance-aircraft.md)

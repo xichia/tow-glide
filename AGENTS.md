@@ -30,7 +30,7 @@ Do not rewrite these away to make a later idea easier.
 - The glider’s tow release is independent and mechanical. It must not depend on tug software, a tug radio command, tug electrical power, or a working data link.
 - Accessibility does not create a shortcut around training, competency, or safety standards.
 - Scale is earned. Do not skip a rung on the [development ladder](md/12-technology-development-ladder.md) because a demo looks good.
-- Cargo gliders and skydiving carriers are applications of the same tug idea, not reasons to drop sport-gliding safety rules.
+- Cargo gliders, skydiving carriers and long-distance electric aircraft are applications of the same tug idea, not reasons to drop sport-gliding safety rules.
 
 ## Canonical RC demonstrator (do not invent replacements)
 

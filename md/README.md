@@ -2,7 +2,7 @@
 
 This is the plain-language map of the Tow-Glide concept. Start with the core vision, then follow the numbered notes to see how the first RC glider relates to the longer-term research programme.
 
-In this documentation, a **tug** is the reusable powered aircraft that supplies take-off and climb energy. A **towed aircraft** is the glider or other aircraft that releases and continues its own flight.
+In this documentation, a **tug** is the reusable powered aircraft that supplies take-off and climb energy. A **towed aircraft** is the glider or other aircraft that releases and continues its own flight. For [long-distance electric aircraft](08-electric-long-distance-aircraft.md), that split also lets the tug keep climb-sized propellers and motors while the towed aircraft keeps a cruise-sized powerplant.
 
 ```
 tow-glide
@@ -34,7 +34,8 @@ tow-glide
 │   ├── A. Sport gliding
 │   ├── B. Cargo / delivery gliders
 │   ├── C. Skydiving — long-term concept
-│   └── D. Experimental / research
+│   ├── D. Experimental / research
+│   └── E. Long-distance electric aircraft
 │
 ├── 5. Public aerospace-sports centre
 │   ├── Fly
@@ -48,8 +49,10 @@ tow-glide
 ├── 7. Safety architecture
 │   └── Pilot control, independent release, defined corridors, redundancy, progressive testing
 │
-├── 8. Electric touring aircraft research
+├── 8. Electric long-distance aircraft
 │   ├── Problem: climb batteries become dead mass in cruise
+│   ├── Problem: climb and cruise want different propellers and motors
+│   ├── Tow climb, then cruise on own propulsion
 │   ├── Concept A — Detachable launch battery
 │   ├── Concept B — Towed battery
 │   └── Concept C — Flying battery / range extender
@@ -71,7 +74,7 @@ tow-glide
 ├── 13. Commercial pathways
 │   ├── First product: drone-towed FPV glider for existing drone owners
 │   ├── Lead SKU: PNP-FPV, A$379 inc GST (working target)
-│   └── Clubs, centres, STEM, UAV, cargo, electric aviation
+│   └── Clubs, centres, STEM, UAV, cargo, long-distance aircraft
 │
 ├── 14. Long-term platform vision
 │   └── Reusable electric aerial infrastructure
@@ -95,7 +98,7 @@ tow-glide
 | 5 | [Public aerospace-sports centre](05-public-aerospace-sports-centre.md) |
 | 6 | [Participant pathway](06-participant-pathway.md) |
 | 7 | [Safety architecture](07-safety-architecture.md) |
-| 8 | [Electric touring aircraft research](08-electric-touring-aircraft-research.md) |
+| 8 | [Electric long-distance aircraft](08-electric-long-distance-aircraft.md) |
 | 9 | [RC technology demonstrator](09-rc-technology-demonstrator.md) |
 | 10 | [RC prototype development](10-rc-prototype-development.md) |
 | 11 | [RC prototype economics](11-rc-prototype-economics.md) |

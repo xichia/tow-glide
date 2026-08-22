@@ -74,7 +74,7 @@ Below ~A$200 the product may feel like a toy; above ~A$700 it competes with anot
 - UAV research
 - Autonomous tug technology
 - Cargo glider technology
-- Electric aviation technology
+- Long-distance electric aircraft
 
 ## How they attach
 
@@ -90,11 +90,11 @@ Below ~A$200 the product may feel like a toy; above ~A$700 it competes with anot
 | UAV research | Instrumented aerotow and cooperative flight | Cargo and formation-energy concepts |
 | Autonomous tug technology | Software, sensors and release management | Licensed tug operations |
 | Cargo glider technology | Unpowered delivery aircraft and tug service | Regional cargo loops |
-| Electric aviation technology | [Detachable, towed and flying-battery](08-electric-touring-aircraft-research.md) research | Range-assist products |
+| Long-distance electric aircraft | Climb-optimised tug, cruise-optimised towed aircraft; [detachable, towed and flying-battery](08-electric-long-distance-aircraft.md) research | Occupied touring and range-assist products after the [development ladder](12-technology-development-ladder.md) |
 
 ## Sequencing
 
-Do not begin with cargo or occupied autonomous aerotow. Begin with the drone-owner glider, clubs, STEM and RC data. The consumer product and the demonstrator use the same airframe. Revenue and evidence should progress up the same [development ladder](12-technology-development-ladder.md) as the hardware.
+Do not begin with cargo, occupied autonomous aerotow or occupied long-distance electric aircraft. Begin with the drone-owner glider, clubs, STEM and RC data. The consumer product and the demonstrator use the same airframe. Revenue and evidence should progress up the same [development ladder](12-technology-development-ladder.md) as the hardware.
 
 A [park or warehouse FPV venue](15-fpv-glider-venue.md) is a later use of that airframe, not a substitute for selling it.
 
@@ -102,3 +102,4 @@ A [park or warehouse FPV venue](15-fpv-glider-venue.md) is a later use of that a
 
 - [15. FPV glider venue](15-fpv-glider-venue.md)
 - [14. Long-term platform vision](14-long-term-platform-vision.md)
+- [8. Electric long-distance aircraft](08-electric-long-distance-aircraft.md)
