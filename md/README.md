@@ -1,6 +1,6 @@
 # Tow-Glide idea tree
 
-This is the plain-language map of the Tow-Glide concept. Start with the core vision, then follow the numbered notes to see how the first RC glider relates to the longer-term research programme.
+This is the plain-language map of the Tow-Glide concept. The same tree is on the [repository README](../README.md). Start with the core vision, then follow the numbered notes to see how the first RC glider relates to the longer-term research programme.
 
 The numbered notes live in folders that match this tree: principle, then launch, applications and people, then the long-distance electric case, then the RC demonstrator, then scale.
 
