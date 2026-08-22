@@ -29,38 +29,62 @@ The first product is a foam, motorless first-person-view (FPV) glider for people
 
 ## Folder tree
 
+Notes stay flat and numbered in `md/`. Artefacts sit in named folders under `docs/`. The idea tree in [`md/README.md`](md/README.md) groups the numbered walk.
+
 ```
-md/
-├── 01-core-vision.md
-├── 02-technology-principle.md
-├── 03-launch-technologies.md
-├── 04-application-family.md
-├── 05-public-aerospace-sports-centre.md
-├── 06-participant-pathway.md
-├── 07-safety-architecture.md
-├── 08-electric-long-distance-aircraft.md
-├── 09-rc-technology-demonstrator.md
-├── 10-rc-prototype-development.md
-├── 11-rc-prototype-economics.md
-├── 12-technology-development-ladder.md
-├── 13-commercial-pathways.md
-├── 14-long-term-platform-vision.md
-└── 15-fpv-glider-venue.md
+tow-glide
+├── README.md
+├── AGENTS.md
+├── md/
+│   ├── README.md
+│   ├── 01-core-vision.md
+│   ├── 02-technology-principle.md
+│   ├── 03-launch-technologies.md
+│   ├── 04-application-family.md
+│   ├── 05-public-aerospace-sports-centre.md
+│   ├── 06-participant-pathway.md
+│   ├── 07-safety-architecture.md
+│   ├── 08-electric-long-distance-aircraft.md
+│   ├── 09-rc-technology-demonstrator.md
+│   ├── 10-rc-prototype-development.md
+│   ├── 11-rc-prototype-economics.md
+│   ├── 12-technology-development-ladder.md
+│   ├── 13-commercial-pathways.md
+│   ├── 14-long-term-platform-vision.md
+│   └── 15-fpv-glider-venue.md
+└── docs/
+    ├── README.md
+    ├── proposals/
+    └── blueprints/
 ```
 
 ## Map
 
+**Principle**
+
 1. [Core vision](md/01-core-vision.md)
 2. [Technology principle](md/02-technology-principle.md)
+
+**Launch, applications and people**
+
 3. [Launch technologies](md/03-launch-technologies.md)
 4. [Application family](md/04-application-family.md)
 5. [Public aerospace-sports centre](md/05-public-aerospace-sports-centre.md)
 6. [Participant pathway](md/06-participant-pathway.md)
 7. [Safety architecture](md/07-safety-architecture.md)
+
+**Electric long-distance aircraft**
+
 8. [Electric long-distance aircraft](md/08-electric-long-distance-aircraft.md)
+
+**RC demonstrator**
+
 9. [RC technology demonstrator](md/09-rc-technology-demonstrator.md)
 10. [RC prototype development](md/10-rc-prototype-development.md)
 11. [RC prototype economics](md/11-rc-prototype-economics.md)
+
+**Scale**
+
 12. [Technology development ladder](md/12-technology-development-ladder.md)
 13. [Commercial pathways](md/13-commercial-pathways.md)
 14. [Long-term platform vision](md/14-long-term-platform-vision.md)
